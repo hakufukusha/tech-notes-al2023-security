@@ -1,0 +1,2 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "exec", "tech-notes-al23-20261204", "cat", "/proc/1/comm"]
+sleep

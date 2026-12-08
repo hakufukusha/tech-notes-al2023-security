@@ -1,0 +1,75 @@
+[
+  {
+    "name": "initial-release",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:51:41.621606+00:00",
+    "ended_utc": "2026-12-07T06:51:41.631078+00:00",
+    "elapsed_seconds": 0.01,
+    "exit_code": 0
+  },
+  {
+    "name": "os",
+    "command": [
+      "cat",
+      "/etc/os-release"
+    ],
+    "started_utc": "2026-12-07T06:51:41.631323+00:00",
+    "ended_utc": "2026-12-07T06:51:41.635997+00:00",
+    "elapsed_seconds": 0.005,
+    "exit_code": 0
+  },
+  {
+    "name": "repo-before",
+    "command": [
+      "dnf",
+      "repolist",
+      "-v"
+    ],
+    "started_utc": "2026-12-07T06:51:41.636463+00:00",
+    "ended_utc": "2026-12-07T06:51:42.349766+00:00",
+    "elapsed_seconds": 0.713,
+    "exit_code": 0
+  },
+  {
+    "name": "packages-before",
+    "command": [
+      "rpm",
+      "-qa",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+    ],
+    "started_utc": "2026-12-07T06:51:42.350071+00:00",
+    "ended_utc": "2026-12-07T06:51:42.441242+00:00",
+    "elapsed_seconds": 0.091,
+    "exit_code": 0
+  },
+  {
+    "name": "rpm-signature-key",
+    "command": [
+      "rpm",
+      "-qi",
+      "gpg-pubkey"
+    ],
+    "started_utc": "2026-12-07T06:51:42.441846+00:00",
+    "ended_utc": "2026-12-07T06:51:42.456957+00:00",
+    "elapsed_seconds": 0.015,
+    "exit_code": 0
+  },
+  {
+    "name": "manual-rpm-ownership",
+    "command": [
+      "rpm",
+      "-qf",
+      "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+      "/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar"
+    ],
+    "started_utc": "2026-12-07T06:53:10.525835+00:00",
+    "ended_utc": "2026-12-07T06:53:10.535798+00:00",
+    "elapsed_seconds": 0.01,
+    "exit_code": 2
+  }
+]

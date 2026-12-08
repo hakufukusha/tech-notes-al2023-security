@@ -1,0 +1,2 @@
+$ ["dnf", "updateinfo", "list", "--available", "--releasever=2023.12.20261204", "--advisory=ALAS2023-2026-3578", "--advisory=ALAS2023-2026-3566", "--advisory=ALAS2023-2026-3560", "--advisory=ALAS2023-2026-3514"]
+Last metadata expiration check: 0:03:14 ago on Mon Dec  7 06:54:23 2026.

@@ -1,0 +1,157 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "inspect", "tech-notes-al23-20261204"]
+[
+    {
+        "Id": "113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529",
+        "Created": "2026-12-07T06:46:18.105523046Z",
+        "Path": "sleep",
+        "Args": [
+            "infinity"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "Pid": 1902,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-07T06:46:18.430076159Z",
+            "FinishedAt": ""
+        },
+        "Image": "sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7",
+        "ResolvConfPath": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/resolv.conf",
+        "HostnamePath": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/hostname",
+        "HostsPath": "/var/lib/nerdctl/1935db59/etchosts/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/hosts",
+        "LogPath": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529-json.log",
+        "Name": "tech-notes-al23-20261204",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "AppArmorProfile": "nerdctl-default",
+        "HostConfig": {
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "driver": "json-file",
+                "address": "/run/containerd/containerd.sock"
+            },
+            "NetworkMode": "bridge",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "CapAdd": [],
+            "CapDrop": [],
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": [],
+            "IpcMode": "private",
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "ReadonlyRootfs": false,
+            "UTSMode": "",
+            "ShmSize": 0,
+            "Sysctls": {
+                "net.ipv4.ip_unprivileged_port_start": "0"
+            },
+            "Runtime": "io.containerd.runc.v2",
+            "CpusetMems": "",
+            "CpusetCpus": "",
+            "CpuQuota": 200000,
+            "CpuShares": 0,
+            "CpuPeriod": 100000,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "Memory": 2147483648,
+            "MemorySwap": 4294967296,
+            "MemoryReservation": 0,
+            "MemorySwappiness": null,
+            "PidsLimit": 256,
+            "Ulimits": null,
+            "OomKillDisable": false,
+            "Devices": null,
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": []
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/resolv.conf",
+                "Destination": "/etc/resolv.conf",
+                "Mode": "bind,rprivate",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/var/lib/nerdctl/1935db59/etchosts/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/hosts",
+                "Destination": "/etc/hosts",
+                "Mode": "bind,rprivate",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529/hostname",
+                "Destination": "/etc/hostname",
+                "Mode": "bind,rprivate",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "113f8db6de32",
+            "AttachStdin": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "HOSTNAME=113f8db6de32"
+            ],
+            "Image": "public.ecr.aws/amazonlinux/amazonlinux@sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7",
+            "Labels": {
+                "containerd.io/restart.explicitly-stopped": "false",
+                "io.containerd.image.config.stop-signal": "SIGTERM",
+                "nerdctl/auto-remove": "false",
+                "nerdctl/dns": "{\"DNSServers\":null,\"DNSResolvConfOptions\":null,\"DNSSearchDomains\":null}",
+                "nerdctl/extraHosts": "[]",
+                "nerdctl/host-config": "{\"BlkioWeight\":0,\"CidFile\":\"\",\"Devices\":null}",
+                "nerdctl/hostname": "113f8db6de32",
+                "nerdctl/image-digest": "sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7",
+                "nerdctl/ipc": "{\"mode\":\"private\"}",
+                "nerdctl/log-config": "{\"driver\":\"json-file\",\"address\":\"/run/containerd/containerd.sock\"}",
+                "nerdctl/log-uri": "binary:///usr/local/bin/nerdctl?_NERDCTL_INTERNAL_LOGGING=%2Fvar%2Flib%2Fnerdctl%2F1935db59",
+                "nerdctl/name": "tech-notes-al23-20261204",
+                "nerdctl/namespace": "tech-notes-al23",
+                "nerdctl/networks": "[\"bridge\"]",
+                "nerdctl/platform": "linux/amd64",
+                "nerdctl/state-dir": "/var/lib/nerdctl/1935db59/containers/tech-notes-al23/113f8db6de32d2ba61c6b8a5fb9b6685caea9e9b9cd06368f3bf269c317ff529"
+            }
+        },
+        "NetworkSettings": {
+            "Ports": {},
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "10.4.0.2",
+            "IPPrefixLen": 24,
+            "MacAddress": "7a:38:e9:3a:0b:8d",
+            "Networks": {
+                "bridge": {
+                    "IPAddress": "10.4.0.2",
+                    "IPPrefixLen": 24,
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "MacAddress": "7a:38:e9:3a:0b:8d"
+                }
+            }
+        }
+    }
+]
+

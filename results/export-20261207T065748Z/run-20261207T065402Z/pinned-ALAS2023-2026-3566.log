@@ -1,0 +1,3 @@
+$ ["dnf", "updateinfo", "info", "--advisory=ALAS2023-2026-3566"]
+Last metadata expiration check: 0:08:58 ago on Mon Dec  7 06:46:45 2026.
+

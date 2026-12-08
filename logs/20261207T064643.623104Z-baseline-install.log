@@ -1,0 +1,519 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "exec", "tech-notes-al23-20261204", "dnf", "install", "-y", "--releasever=2023.12.20261120", "nodejs22", "nodejs24", "openssl", "python3", "tomcat10", "java-17-amazon-corretto-devel", "tar", "gzip", "xz", "procps-ng"]
+Amazon Linux 2023 repository                     20 MB/s |  91 MB     00:04    
+Last metadata expiration check: 0:00:24 ago on Mon Dec  7 06:46:45 2026.
+Package python3-3.9.25-1.amzn2023.0.11.x86_64 is already installed.
+Dependencies resolved.
+=================================================================================================
+ Package                            Arch    Version                            Repository    Size
+=================================================================================================
+Installing:
+ gzip                               x86_64  1.12-1.amzn2023.0.1                amazonlinux  160 k
+ java-17-amazon-corretto-devel      x86_64  1:17.0.21.1.2-1.amzn2023.1         amazonlinux  142 k
+ nodejs22                           x86_64  1:22.23.5-1.amzn2023.0.1           amazonlinux   55 k
+ nodejs24                           x86_64  1:24.22.3-1.amzn2023.0.1           amazonlinux   57 k
+ openssl                            x86_64  1:3.5.8-1.amzn2023.0.4             amazonlinux  1.4 M
+ procps-ng                          x86_64  3.3.17-1.amzn2023.0.2              amazonlinux  331 k
+ tar                                x86_64  2:1.34-1.amzn2023.0.4              amazonlinux  879 k
+ tomcat10                           noarch  1:10.1.61-1.amzn2023.0.1           amazonlinux   95 k
+ xz                                 x86_64  5.2.5-9.amzn2023.0.2               amazonlinux  215 k
+Installing dependencies:
+ apr                                x86_64  1.7.5-1.amzn2023.0.4               amazonlinux  129 k
+ cairo                              x86_64  1.18.0-4.amzn2023.0.3              amazonlinux  717 k
+ chkconfig                          x86_64  1.15-2.amzn2023.0.2                amazonlinux  161 k
+ cracklib                           x86_64  2.9.6-27.amzn2023.0.2              amazonlinux   82 k
+ dbus                               x86_64  1:1.12.28-1.amzn2023.0.1           amazonlinux  8.5 k
+ dbus-broker                        x86_64  32-1.amzn2023.0.2                  amazonlinux  174 k
+ dbus-common                        noarch  1:1.12.28-1.amzn2023.0.1           amazonlinux   15 k
+ device-mapper                      x86_64  1.02.185-1.amzn2023.0.6            amazonlinux  137 k
+ device-mapper-libs                 x86_64  1.02.185-1.amzn2023.0.6            amazonlinux  176 k
+ diffutils                          x86_64  3.8-1.amzn2023.0.2                 amazonlinux  370 k
+ ecj                                noarch  1:4.23-1.amzn2023.0.4              amazonlinux  2.4 M
+ findutils                          x86_64  1:4.8.0-2.amzn2023.0.2             amazonlinux  539 k
+ fonts-filesystem                   noarch  1:2.0.5-12.amzn2023.0.2            amazonlinux  9.5 k
+ google-noto-fonts-common           noarch  20240401-1.amzn2023.0.2            amazonlinux   17 k
+ google-noto-sans-vf-fonts          noarch  20240401-1.amzn2023.0.2            amazonlinux  593 k
+ graphite2                          x86_64  1.3.14-7.amzn2023.0.3              amazonlinux   97 k
+ harfbuzz                           x86_64  7.0.0-2.amzn2023.0.2               amazonlinux  873 k
+ java-17-amazon-corretto-headless   x86_64  1:17.0.21.1.2-1.amzn2023.1         amazonlinux   91 M
+ javapackages-filesystem            noarch  6.0.0-7.amzn2023.0.6               amazonlinux   12 k
+ javapackages-tools                 noarch  6.0.0-7.amzn2023.0.6               amazonlinux   25 k
+ kmod-libs                          x86_64  29-2.amzn2023.0.6                  amazonlinux   62 k
+ langpacks-core-font-en             noarch  3.0-21.amzn2023.0.4                amazonlinux   10 k
+ libX11                             x86_64  1.8.10-2.amzn2023.0.3              amazonlinux  655 k
+ libX11-common                      noarch  1.8.10-2.amzn2023.0.3              amazonlinux  144 k
+ libXau                             x86_64  1.0.11-6.amzn2023.0.1              amazonlinux   33 k
+ libXext                            x86_64  1.3.6-1.amzn2023.0.1               amazonlinux   42 k
+ libXrender                         x86_64  0.9.11-6.amzn2023.0.2              amazonlinux   28 k
+ libargon2                          x86_64  20171227-9.amzn2023.0.2            amazonlinux   29 k
+ libbrotli                          x86_64  1.1.0-1.amzn2023.0.2               amazonlinux  333 k
+ libdb                              x86_64  5.3.28-49.amzn2023.0.2             amazonlinux  756 k
+ libeconf                           x86_64  0.7.9-1.amzn2023.0.1               amazonlinux   36 k
+ libfdisk                           x86_64  2.37.4-1.amzn2023.0.7              amazonlinux  152 k
+ libjpeg-turbo                      x86_64  2.1.4-2.amzn2023.0.5               amazonlinux  190 k
+ libpng                             x86_64  2:1.6.37-10.amzn2023.0.13          amazonlinux  128 k
+ libpwquality                       x86_64  1.4.4-6.amzn2023.0.2               amazonlinux  106 k
+ libseccomp                         x86_64  2.5.3-1.amzn2023.0.2               amazonlinux   71 k
+ libselinux-utils                   x86_64  3.4-5.amzn2023.0.2                 amazonlinux  142 k
+ libsemanage                        x86_64  3.4-5.amzn2023.0.2                 amazonlinux  121 k
+ libutempter                        x86_64  1.2.1-4.amzn2023.0.2               amazonlinux   26 k
+ libxcb                             x86_64  1.17.0-1.amzn2023.0.1              amazonlinux  235 k
+ nodejs22-libs                      x86_64  1:22.23.5-1.amzn2023.0.1           amazonlinux   21 M
+ nodejs24-libs                      x86_64  1:24.22.3-1.amzn2023.0.1           amazonlinux   19 M
+ pam                                x86_64  1.5.1-8.amzn2023.0.8               amazonlinux  550 k
+ pixman                             x86_64  0.43.4-1.amzn2023.0.4              amazonlinux  296 k
+ policycoreutils                    x86_64  3.4-6.amzn2023.0.3                 amazonlinux  210 k
+ rpm-plugin-selinux                 x86_64  4.16.1.3-29.amzn2023.0.10          amazonlinux   15 k
+ selinux-policy                     noarch  38.1.76-1.amzn2023.0.3             amazonlinux   37 k
+ selinux-policy-targeted            noarch  38.1.76-1.amzn2023.0.3             amazonlinux  6.5 M
+ shadow-utils                       x86_64  2:4.9-12.amzn2023.0.4              amazonlinux  1.1 M
+ systemd                            x86_64  252.23-15.amzn2023                 amazonlinux  4.2 M
+ systemd-libs                       x86_64  252.23-15.amzn2023                 amazonlinux  615 k
+ systemd-pam                        x86_64  252.23-15.amzn2023                 amazonlinux  317 k
+ tomcat10-el-5.0-api                noarch  1:10.1.61-1.amzn2023.0.1           amazonlinux  110 k
+ tomcat10-jsp-3.1-api               noarch  1:10.1.61-1.amzn2023.0.1           amazonlinux   77 k
+ tomcat10-lib                       noarch  1:10.1.61-1.amzn2023.0.1           amazonlinux  7.1 M
+ tomcat10-servlet-6.0-api           noarch  1:10.1.61-1.amzn2023.0.1           amazonlinux  361 k
+ util-linux                         x86_64  2.37.4-1.amzn2023.0.7              amazonlinux  2.2 M
+ util-linux-core                    x86_64  2.37.4-1.amzn2023.0.7              amazonlinux  436 k
+ which                              x86_64  2.21-26.amzn2023.0.2               amazonlinux   42 k
+ xkeyboard-config                   noarch  2.41-1.amzn2023.0.1                amazonlinux  922 k
+ xml-common                         noarch  0.6.3-56.amzn2023.0.2              amazonlinux   32 k
+Installing weak dependencies:
+ alsa-lib                           x86_64  1.2.7.2-1.amzn2023.0.5             amazonlinux  503 k
+ cryptsetup-libs                    x86_64  2.6.1-1.amzn2023.0.1               amazonlinux  489 k
+ dejavu-sans-fonts                  noarch  2.37-16.amzn2023.0.2               amazonlinux  1.3 M
+ dejavu-sans-mono-fonts             noarch  2.37-16.amzn2023.0.2               amazonlinux  467 k
+ dejavu-serif-fonts                 noarch  2.37-16.amzn2023.0.2               amazonlinux  1.0 M
+ fontconfig                         x86_64  2.13.94-2.amzn2023.0.2             amazonlinux  273 k
+ freetype                           x86_64  2.13.2-5.amzn2023.0.2              amazonlinux  422 k
+ libxkbcommon                       x86_64  1.6.0-2.amzn2023.0.1               amazonlinux  145 k
+ nodejs22-docs                      noarch  1:22.23.5-1.amzn2023.0.1           amazonlinux  9.1 M
+ nodejs22-full-i18n                 x86_64  1:22.23.5-1.amzn2023.0.1           amazonlinux  8.9 M
+ nodejs22-npm                       x86_64  1:10.9.9-1.22.23.5.1.amzn2023.0.1  amazonlinux  2.0 M
+ nodejs24-docs                      noarch  1:24.22.3-1.amzn2023.0.1           amazonlinux   11 M
+ nodejs24-full-i18n                 x86_64  1:24.22.3-1.amzn2023.0.1           amazonlinux  8.9 M
+ nodejs24-npm                       noarch  1:11.19.1-1.24.22.3.1.amzn2023.0.1 amazonlinux  2.1 M
+ qrencode-libs                      x86_64  4.1.1-2.amzn2023.0.2               amazonlinux   66 k
+ systemd-networkd                   x86_64  252.23-15.amzn2023                 amazonlinux  617 k
+ systemd-resolved                   x86_64  252.23-15.amzn2023                 amazonlinux  269 k
+ tomcat-native                      x86_64  2.0.16-1.amzn2023.0.1              amazonlinux   45 k
+
+Transaction Summary
+=================================================================================================
+Install  88 Packages
+
+Total download size: 217 M
+Installed size: 791 M
+Downloading Packages:
+(1/88): apr-1.7.5-1.amzn2023.0.4.x86_64.rpm     2.0 MB/s | 129 kB     00:00    
+(2/88): alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64. 5.3 MB/s | 503 kB     00:00    
+(3/88): chkconfig-1.15-2.amzn2023.0.2.x86_64.rp 5.4 MB/s | 161 kB     00:00    
+(4/88): cairo-1.18.0-4.amzn2023.0.3.x86_64.rpm  6.8 MB/s | 717 kB     00:00    
+(5/88): cracklib-2.9.6-27.amzn2023.0.2.x86_64.r 3.3 MB/s |  82 kB     00:00    
+(6/88): cryptsetup-libs-2.6.1-1.amzn2023.0.1.x8  13 MB/s | 489 kB     00:00    
+(7/88): dbus-1.12.28-1.amzn2023.0.1.x86_64.rpm  319 kB/s | 8.5 kB     00:00    
+(8/88): dbus-broker-32-1.amzn2023.0.2.x86_64.rp 6.1 MB/s | 174 kB     00:00    
+(9/88): dbus-common-1.12.28-1.amzn2023.0.1.noar 653 kB/s |  15 kB     00:00    
+(10/88): dejavu-sans-fonts-2.37-16.amzn2023.0.2  14 MB/s | 1.3 MB     00:00    
+(11/88): dejavu-sans-mono-fonts-2.37-16.amzn202 4.0 MB/s | 467 kB     00:00    
+(12/88): dejavu-serif-fonts-2.37-16.amzn2023.0. 5.7 MB/s | 1.0 MB     00:00    
+(13/88): device-mapper-1.02.185-1.amzn2023.0.6. 1.2 MB/s | 137 kB     00:00    
+(14/88): device-mapper-libs-1.02.185-1.amzn2023 2.0 MB/s | 176 kB     00:00    
+(15/88): diffutils-3.8-1.amzn2023.0.2.x86_64.rp 3.3 MB/s | 370 kB     00:00    
+(16/88): findutils-4.8.0-2.amzn2023.0.2.x86_64. 3.6 MB/s | 539 kB     00:00    
+(17/88): ecj-4.23-1.amzn2023.0.4.noarch.rpm      11 MB/s | 2.4 MB     00:00    
+(18/88): fontconfig-2.13.94-2.amzn2023.0.2.x86_ 2.3 MB/s | 273 kB     00:00    
+(19/88): fonts-filesystem-2.0.5-12.amzn2023.0.2 133 kB/s | 9.5 kB     00:00    
+(20/88): freetype-2.13.2-5.amzn2023.0.2.x86_64. 2.3 MB/s | 422 kB     00:00    
+(21/88): google-noto-fonts-common-20240401-1.am  95 kB/s |  17 kB     00:00    
+(22/88): google-noto-sans-vf-fonts-20240401-1.a 2.7 MB/s | 593 kB     00:00    
+(23/88): graphite2-1.3.14-7.amzn2023.0.3.x86_64 2.1 MB/s |  97 kB     00:00    
+(24/88): gzip-1.12-1.amzn2023.0.1.x86_64.rpm    2.1 MB/s | 160 kB     00:00    
+(25/88): harfbuzz-7.0.0-2.amzn2023.0.2.x86_64.r  21 MB/s | 873 kB     00:00    
+(26/88): javapackages-filesystem-6.0.0-7.amzn20  43 kB/s |  12 kB     00:00    
+(27/88): javapackages-tools-6.0.0-7.amzn2023.0. 117 kB/s |  25 kB     00:00    
+(28/88): java-17-amazon-corretto-devel-17.0.21. 221 kB/s | 142 kB     00:00    
+(29/88): kmod-libs-29-2.amzn2023.0.6.x86_64.rpm 243 kB/s |  62 kB     00:00    
+(30/88): langpacks-core-font-en-3.0-21.amzn2023  38 kB/s |  10 kB     00:00    
+(31/88): libX11-1.8.10-2.amzn2023.0.3.x86_64.rp 2.4 MB/s | 655 kB     00:00    
+(32/88): libX11-common-1.8.10-2.amzn2023.0.3.no 503 kB/s | 144 kB     00:00    
+(33/88): libXau-1.0.11-6.amzn2023.0.1.x86_64.rp 120 kB/s |  33 kB     00:00    
+(34/88): libXext-1.3.6-1.amzn2023.0.1.x86_64.rp 198 kB/s |  42 kB     00:00    
+(35/88): libXrender-0.9.11-6.amzn2023.0.2.x86_6 134 kB/s |  28 kB     00:00    
+(36/88): libargon2-20171227-9.amzn2023.0.2.x86_ 124 kB/s |  29 kB     00:00    
+(37/88): libbrotli-1.1.0-1.amzn2023.0.2.x86_64. 1.3 MB/s | 333 kB     00:00    
+(38/88): libdb-5.3.28-49.amzn2023.0.2.x86_64.rp 3.5 MB/s | 756 kB     00:00    
+(39/88): java-17-amazon-corretto-headless-17.0.  40 MB/s |  91 MB     00:02    
+(40/88): libeconf-0.7.9-1.amzn2023.0.1.x86_64.r  71 kB/s |  36 kB     00:00    
+(41/88): libfdisk-2.37.4-1.amzn2023.0.7.x86_64. 350 kB/s | 152 kB     00:00    
+(42/88): libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86 2.5 MB/s | 190 kB     00:00    
+(43/88): libpng-1.6.37-10.amzn2023.0.13.x86_64. 1.7 MB/s | 128 kB     00:00    
+(44/88): libpwquality-1.4.4-6.amzn2023.0.2.x86_ 1.4 MB/s | 106 kB     00:00    
+(45/88): libseccomp-2.5.3-1.amzn2023.0.2.x86_64 2.6 MB/s |  71 kB     00:00    
+(46/88): libsemanage-3.4-5.amzn2023.0.2.x86_64. 4.2 MB/s | 121 kB     00:00    
+(47/88): libselinux-utils-3.4-5.amzn2023.0.2.x8 2.2 MB/s | 142 kB     00:00    
+(48/88): libutempter-1.2.1-4.amzn2023.0.2.x86_6 689 kB/s |  26 kB     00:00    
+(49/88): libxcb-1.17.0-1.amzn2023.0.1.x86_64.rp 3.2 MB/s | 235 kB     00:00    
+(50/88): libxkbcommon-1.6.0-2.amzn2023.0.1.x86_ 1.8 MB/s | 145 kB     00:00    
+(51/88): nodejs22-22.23.5-1.amzn2023.0.1.x86_64 683 kB/s |  55 kB     00:00    
+(52/88): nodejs22-docs-22.23.5-1.amzn2023.0.1.n  36 MB/s | 9.1 MB     00:00    
+(53/88): nodejs22-npm-10.9.9-1.22.23.5.1.amzn20 4.3 MB/s | 2.0 MB     00:00    
+(54/88): nodejs22-full-i18n-22.23.5-1.amzn2023.  12 MB/s | 8.9 MB     00:00    
+(55/88): nodejs24-24.22.3-1.amzn2023.0.1.x86_64 330 kB/s |  57 kB     00:00    
+(56/88): nodejs22-libs-22.23.5-1.amzn2023.0.1.x  21 MB/s |  21 MB     00:00    
+(57/88): nodejs24-docs-24.22.3-1.amzn2023.0.1.n  27 MB/s |  11 MB     00:00    
+(58/88): nodejs24-full-i18n-24.22.3-1.amzn2023.  18 MB/s | 8.9 MB     00:00    
+(59/88): nodejs24-npm-11.19.1-1.24.22.3.1.amzn2 6.4 MB/s | 2.1 MB     00:00    
+(60/88): nodejs24-libs-24.22.3-1.amzn2023.0.1.x  27 MB/s |  19 MB     00:00    
+(61/88): openssl-3.5.8-1.amzn2023.0.4.x86_64.rp 3.9 MB/s | 1.4 MB     00:00    
+(62/88): pam-1.5.1-8.amzn2023.0.8.x86_64.rpm    2.4 MB/s | 550 kB     00:00    
+(63/88): pixman-0.43.4-1.amzn2023.0.4.x86_64.rp 3.2 MB/s | 296 kB     00:00    
+(64/88): policycoreutils-3.4-6.amzn2023.0.3.x86 2.3 MB/s | 210 kB     00:00    
+(65/88): procps-ng-3.3.17-1.amzn2023.0.2.x86_64 3.7 MB/s | 331 kB     00:00    
+(66/88): qrencode-libs-4.1.1-2.amzn2023.0.2.x86 1.9 MB/s |  66 kB     00:00    
+(67/88): rpm-plugin-selinux-4.16.1.3-29.amzn202 398 kB/s |  15 kB     00:00    
+(68/88): selinux-policy-38.1.76-1.amzn2023.0.3. 997 kB/s |  37 kB     00:00    
+(69/88): shadow-utils-4.9-12.amzn2023.0.4.x86_6 4.1 MB/s | 1.1 MB     00:00    
+(70/88): systemd-252.23-15.amzn2023.x86_64.rpm   13 MB/s | 4.2 MB     00:00    
+(71/88): selinux-policy-targeted-38.1.76-1.amzn  18 MB/s | 6.5 MB     00:00    
+(72/88): systemd-libs-252.23-15.amzn2023.x86_64 5.5 MB/s | 615 kB     00:00    
+(73/88): systemd-networkd-252.23-15.amzn2023.x8 8.3 MB/s | 617 kB     00:00    
+(74/88): systemd-pam-252.23-15.amzn2023.x86_64. 2.9 MB/s | 317 kB     00:00    
+(75/88): systemd-resolved-252.23-15.amzn2023.x8 2.2 MB/s | 269 kB     00:00    
+(76/88): tar-1.34-1.amzn2023.0.4.x86_64.rpm     4.1 MB/s | 879 kB     00:00    
+(77/88): tomcat-native-2.0.16-1.amzn2023.0.1.x8 310 kB/s |  45 kB     00:00    
+(78/88): tomcat10-10.1.61-1.amzn2023.0.1.noarch 253 kB/s |  95 kB     00:00    
+(79/88): tomcat10-el-5.0-api-10.1.61-1.amzn2023 318 kB/s | 110 kB     00:00    
+(80/88): tomcat10-jsp-3.1-api-10.1.61-1.amzn202 218 kB/s |  77 kB     00:00    
+(81/88): util-linux-2.37.4-1.amzn2023.0.7.x86_6  12 MB/s | 2.2 MB     00:00    
+(82/88): util-linux-core-2.37.4-1.amzn2023.0.7. 9.5 MB/s | 436 kB     00:00    
+(83/88): which-2.21-26.amzn2023.0.2.x86_64.rpm  732 kB/s |  42 kB     00:00    
+(84/88): tomcat10-lib-10.1.61-1.amzn2023.0.1.no  10 MB/s | 7.1 MB     00:00    
+(85/88): xkeyboard-config-2.41-1.amzn2023.0.1.n 2.8 MB/s | 922 kB     00:00    
+(86/88): tomcat10-servlet-6.0-api-10.1.61-1.amz 585 kB/s | 361 kB     00:00    
+(87/88): xml-common-0.6.3-56.amzn2023.0.2.noarc 1.2 MB/s |  32 kB     00:00    
+(88/88): xz-5.2.5-9.amzn2023.0.2.x86_64.rpm     5.9 MB/s | 215 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                            30 MB/s | 217 MB     00:07     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Running scriptlet: selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noarc   1/1 
+  Preparing        :                                                        1/1 
+  Installing       : javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarc    1/88 
+  Installing       : systemd-libs-252.23-15.amzn2023.x86_64                2/88 
+  Installing       : fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch       3/88 
+  Installing       : dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch    4/88 
+  Installing       : dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch         5/88 
+  Installing       : util-linux-core-2.37.4-1.amzn2023.0.7.x86_64          6/88 
+  Running scriptlet: util-linux-core-2.37.4-1.amzn2023.0.7.x86_64          6/88 
+  Installing       : nodejs24-docs-1:24.22.3-1.amzn2023.0.1.noarch         7/88 
+  Installing       : nodejs22-docs-1:22.23.5-1.amzn2023.0.1.noarch         8/88 
+  Installing       : libsemanage-3.4-5.amzn2023.0.2.x86_64                 9/88 
+  Installing       : shadow-utils-2:4.9-12.amzn2023.0.4.x86_64            10/88 
+  Installing       : libpng-2:1.6.37-10.amzn2023.0.13.x86_64              11/88 
+  Installing       : libfdisk-2.37.4-1.amzn2023.0.7.x86_64                12/88 
+  Installing       : libbrotli-1.1.0-1.amzn2023.0.2.x86_64                13/88 
+  Installing       : diffutils-3.8-1.amzn2023.0.2.x86_64                  14/88 
+  Installing       : nodejs22-libs-1:22.23.5-1.amzn2023.0.1.x86_64        15/88 
+  Running scriptlet: libutempter-1.2.1-4.amzn2023.0.2.x86_64              16/88 
+  Installing       : libutempter-1.2.1-4.amzn2023.0.2.x86_64              16/88 
+  Installing       : dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch       17/88 
+  Running scriptlet: xml-common-0.6.3-56.amzn2023.0.2.noarch              18/88 
+  Installing       : xml-common-0.6.3-56.amzn2023.0.2.noarch              18/88 
+  Installing       : xkeyboard-config-2.41-1.amzn2023.0.1.noarch          19/88 
+  Installing       : libxkbcommon-1.6.0-2.amzn2023.0.1.x86_64             20/88 
+  Installing       : which-2.21-26.amzn2023.0.2.x86_64                    21/88 
+  Installing       : qrencode-libs-4.1.1-2.amzn2023.0.2.x86_64            22/88 
+  Installing       : pixman-0.43.4-1.amzn2023.0.4.x86_64                  23/88 
+  Installing       : openssl-1:3.5.8-1.amzn2023.0.4.x86_64                24/88 
+  Installing       : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.1.x86_64   25/88 
+  Installing       : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86   26/88 
+  Installing       : nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64             27/88 
+  Running scriptlet: nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64             27/88 
+INFO: registered node-22 in the alternatives
+
+  Installing       : nodejs24-libs-1:24.22.3-1.amzn2023.0.1.x86_64        28/88 
+  Installing       : nodejs24-full-i18n-1:24.22.3-1.amzn2023.0.1.x86_64   29/88 
+  Installing       : nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.no   30/88 
+  Installing       : nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             31/88 
+  Running scriptlet: nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             31/88 
+INFO: registered node-24 in the alternatives
+
+  Installing       : libselinux-utils-3.4-5.amzn2023.0.2.x86_64           32/88 
+  Installing       : libseccomp-2.5.3-1.amzn2023.0.2.x86_64               33/88 
+  Installing       : libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64            34/88 
+  Installing       : libeconf-0.7.9-1.amzn2023.0.1.x86_64                 35/88 
+  Installing       : libdb-5.3.28-49.amzn2023.0.2.x86_64                  36/88 
+  Installing       : libargon2-20171227-9.amzn2023.0.2.x86_64             37/88 
+  Installing       : libXau-1.0.11-6.amzn2023.0.1.x86_64                  38/88 
+  Installing       : libxcb-1.17.0-1.amzn2023.0.1.x86_64                  39/88 
+  Installing       : libX11-common-1.8.10-2.amzn2023.0.3.noarch           40/88 
+  Installing       : libX11-1.8.10-2.amzn2023.0.3.x86_64                  41/88 
+  Installing       : libXext-1.3.6-1.amzn2023.0.1.x86_64                  42/88 
+  Installing       : libXrender-0.9.11-6.amzn2023.0.2.x86_64              43/88 
+  Installing       : kmod-libs-29-2.amzn2023.0.6.x86_64                   44/88 
+  Installing       : gzip-1.12-1.amzn2023.0.1.x86_64                      45/88 
+  Installing       : cracklib-2.9.6-27.amzn2023.0.2.x86_64                46/88 
+  Installing       : pam-1.5.1-8.amzn2023.0.8.x86_64                      47/88 
+  Installing       : libpwquality-1.4.4-6.amzn2023.0.2.x86_64             48/88 
+  Installing       : util-linux-2.37.4-1.amzn2023.0.7.x86_64              49/88 
+warning: /etc/adjtime created as /etc/adjtime.rpmnew
+
+  Running scriptlet: util-linux-2.37.4-1.amzn2023.0.7.x86_64              49/88 
+  Installing       : policycoreutils-3.4-6.amzn2023.0.3.x86_64            50/88 
+  Running scriptlet: policycoreutils-3.4-6.amzn2023.0.3.x86_64            50/88 
+  Installing       : rpm-plugin-selinux-4.16.1.3-29.amzn2023.0.10.x86_6   51/88 
+  Installing       : selinux-policy-38.1.76-1.amzn2023.0.3.noarch         52/88 
+  Running scriptlet: selinux-policy-38.1.76-1.amzn2023.0.3.noarch         52/88 
+  Running scriptlet: selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noa   53/88 
+  Installing       : selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noa   53/88 
+  Running scriptlet: selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noa   53/88 
+  Installing       : graphite2-1.3.14-7.amzn2023.0.3.x86_64               54/88 
+  Installing       : google-noto-fonts-common-20240401-1.amzn2023.0.2.n   55/88 
+  Installing       : google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.   56/88 
+  Installing       : langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch    57/88 
+  Installing       : cairo-1.18.0-4.amzn2023.0.3.x86_64                   58/88 
+  Installing       : harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                 59/88 
+  Installing       : freetype-2.13.2-5.amzn2023.0.2.x86_64                60/88 
+  Installing       : fontconfig-2.13.94-2.amzn2023.0.2.x86_64             61/88 
+  Running scriptlet: fontconfig-2.13.94-2.amzn2023.0.2.x86_64             61/88 
+  Installing       : findutils-1:4.8.0-2.amzn2023.0.2.x86_64              62/88 
+  Installing       : dbus-common-1:1.12.28-1.amzn2023.0.1.noarch          63/88 
+  Running scriptlet: dbus-common-1:1.12.28-1.amzn2023.0.1.noarch          63/88 
+  Running scriptlet: dbus-broker-32-1.amzn2023.0.2.x86_64                 64/88 
+  Installing       : dbus-broker-32-1.amzn2023.0.2.x86_64                 64/88 
+  Running scriptlet: dbus-broker-32-1.amzn2023.0.2.x86_64                 64/88 
+  Installing       : dbus-1:1.12.28-1.amzn2023.0.1.x86_64                 65/88 
+  Installing       : cryptsetup-libs-2.6.1-1.amzn2023.0.1.x86_64          66/88 
+  Installing       : device-mapper-libs-1.02.185-1.amzn2023.0.6.x86_64    67/88 
+  Installing       : device-mapper-1.02.185-1.amzn2023.0.6.x86_64         68/88 
+  Installing       : systemd-networkd-252.23-15.amzn2023.x86_64           69/88 
+  Running scriptlet: systemd-networkd-252.23-15.amzn2023.x86_64           69/88 
+  Installing       : systemd-pam-252.23-15.amzn2023.x86_64                70/88 
+  Installing       : systemd-resolved-252.23-15.amzn2023.x86_64           71/88 
+  Running scriptlet: systemd-resolved-252.23-15.amzn2023.x86_64           71/88 
+  Installing       : systemd-252.23-15.amzn2023.x86_64                    72/88 
+  Running scriptlet: systemd-252.23-15.amzn2023.x86_64                    72/88 
+Creating group 'input' with GID 104.
+Creating group 'kvm' with GID 36.
+Creating group 'render' with GID 105.
+Creating group 'sgx' with GID 106.
+Creating group 'systemd-journal' with GID 190.
+Creating group 'systemd-network' with GID 192.
+Creating user 'systemd-network' (systemd Network Management) with UID 192 and GID 192.
+Creating group 'systemd-oom' with GID 999.
+Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 999 and GID 999.
+Creating group 'systemd-resolve' with GID 193.
+Creating user 'systemd-resolve' (systemd Resolver) with UID 193 and GID 193.
+
+  Installing       : chkconfig-1.15-2.amzn2023.0.2.x86_64                 73/88 
+  Installing       : apr-1.7.5-1.amzn2023.0.4.x86_64                      74/88 
+  Installing       : tomcat-native-2.0.16-1.amzn2023.0.1.x86_64           75/88 
+  Installing       : alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64               76/88 
+  Installing       : java-17-amazon-corretto-headless-1:17.0.21.1.2-1.a   77/88 
+  Running scriptlet: java-17-amazon-corretto-headless-1:17.0.21.1.2-1.a   77/88 
+  Installing       : tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   78/88 
+  Running scriptlet: tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   78/88 
+  Installing       : tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   79/88 
+  Running scriptlet: tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   79/88 
+  Installing       : tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   80/88 
+  Running scriptlet: tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   80/88 
+  Installing       : ecj-1:4.23-1.amzn2023.0.4.noarch                     81/88 
+  Installing       : tomcat10-lib-1:10.1.61-1.amzn2023.0.1.noarch         82/88 
+  Installing       : javapackages-tools-6.0.0-7.amzn2023.0.6.noarch       83/88 
+  Running scriptlet: tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             84/88 
+  Installing       : tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             84/88 
+  Running scriptlet: tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             84/88 
+  Installing       : java-17-amazon-corretto-devel-1:17.0.21.1.2-1.amzn   85/88 
+  Running scriptlet: java-17-amazon-corretto-devel-1:17.0.21.1.2-1.amzn   85/88 
+  Installing       : procps-ng-3.3.17-1.amzn2023.0.2.x86_64               86/88 
+  Installing       : xz-5.2.5-9.amzn2023.0.2.x86_64                       87/88 
+  Installing       : tar-2:1.34-1.amzn2023.0.4.x86_64                     88/88 
+  Running scriptlet: pam-1.5.1-8.amzn2023.0.8.x86_64                      88/88 
+  Running scriptlet: selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noa   88/88 
+  Running scriptlet: fontconfig-2.13.94-2.amzn2023.0.2.x86_64             88/88 
+  Running scriptlet: systemd-resolved-252.23-15.amzn2023.x86_64           88/88 
+  Running scriptlet: tar-2:1.34-1.amzn2023.0.4.x86_64                     88/88 
+  Verifying        : alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64                1/88 
+  Verifying        : apr-1.7.5-1.amzn2023.0.4.x86_64                       2/88 
+  Verifying        : cairo-1.18.0-4.amzn2023.0.3.x86_64                    3/88 
+  Verifying        : chkconfig-1.15-2.amzn2023.0.2.x86_64                  4/88 
+  Verifying        : cracklib-2.9.6-27.amzn2023.0.2.x86_64                 5/88 
+  Verifying        : cryptsetup-libs-2.6.1-1.amzn2023.0.1.x86_64           6/88 
+  Verifying        : dbus-1:1.12.28-1.amzn2023.0.1.x86_64                  7/88 
+  Verifying        : dbus-broker-32-1.amzn2023.0.2.x86_64                  8/88 
+  Verifying        : dbus-common-1:1.12.28-1.amzn2023.0.1.noarch           9/88 
+  Verifying        : dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch        10/88 
+  Verifying        : dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch   11/88 
+  Verifying        : dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch       12/88 
+  Verifying        : device-mapper-1.02.185-1.amzn2023.0.6.x86_64         13/88 
+  Verifying        : device-mapper-libs-1.02.185-1.amzn2023.0.6.x86_64    14/88 
+  Verifying        : diffutils-3.8-1.amzn2023.0.2.x86_64                  15/88 
+  Verifying        : ecj-1:4.23-1.amzn2023.0.4.noarch                     16/88 
+  Verifying        : findutils-1:4.8.0-2.amzn2023.0.2.x86_64              17/88 
+  Verifying        : fontconfig-2.13.94-2.amzn2023.0.2.x86_64             18/88 
+  Verifying        : fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch      19/88 
+  Verifying        : freetype-2.13.2-5.amzn2023.0.2.x86_64                20/88 
+  Verifying        : google-noto-fonts-common-20240401-1.amzn2023.0.2.n   21/88 
+  Verifying        : google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.   22/88 
+  Verifying        : graphite2-1.3.14-7.amzn2023.0.3.x86_64               23/88 
+  Verifying        : gzip-1.12-1.amzn2023.0.1.x86_64                      24/88 
+  Verifying        : harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                 25/88 
+  Verifying        : java-17-amazon-corretto-devel-1:17.0.21.1.2-1.amzn   26/88 
+  Verifying        : java-17-amazon-corretto-headless-1:17.0.21.1.2-1.a   27/88 
+  Verifying        : javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarc   28/88 
+  Verifying        : javapackages-tools-6.0.0-7.amzn2023.0.6.noarch       29/88 
+  Verifying        : kmod-libs-29-2.amzn2023.0.6.x86_64                   30/88 
+  Verifying        : langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch    31/88 
+  Verifying        : libX11-1.8.10-2.amzn2023.0.3.x86_64                  32/88 
+  Verifying        : libX11-common-1.8.10-2.amzn2023.0.3.noarch           33/88 
+  Verifying        : libXau-1.0.11-6.amzn2023.0.1.x86_64                  34/88 
+  Verifying        : libXext-1.3.6-1.amzn2023.0.1.x86_64                  35/88 
+  Verifying        : libXrender-0.9.11-6.amzn2023.0.2.x86_64              36/88 
+  Verifying        : libargon2-20171227-9.amzn2023.0.2.x86_64             37/88 
+  Verifying        : libbrotli-1.1.0-1.amzn2023.0.2.x86_64                38/88 
+  Verifying        : libdb-5.3.28-49.amzn2023.0.2.x86_64                  39/88 
+  Verifying        : libeconf-0.7.9-1.amzn2023.0.1.x86_64                 40/88 
+  Verifying        : libfdisk-2.37.4-1.amzn2023.0.7.x86_64                41/88 
+  Verifying        : libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64            42/88 
+  Verifying        : libpng-2:1.6.37-10.amzn2023.0.13.x86_64              43/88 
+  Verifying        : libpwquality-1.4.4-6.amzn2023.0.2.x86_64             44/88 
+  Verifying        : libseccomp-2.5.3-1.amzn2023.0.2.x86_64               45/88 
+  Verifying        : libselinux-utils-3.4-5.amzn2023.0.2.x86_64           46/88 
+  Verifying        : libsemanage-3.4-5.amzn2023.0.2.x86_64                47/88 
+  Verifying        : libutempter-1.2.1-4.amzn2023.0.2.x86_64              48/88 
+  Verifying        : libxcb-1.17.0-1.amzn2023.0.1.x86_64                  49/88 
+  Verifying        : libxkbcommon-1.6.0-2.amzn2023.0.1.x86_64             50/88 
+  Verifying        : nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64             51/88 
+  Verifying        : nodejs22-docs-1:22.23.5-1.amzn2023.0.1.noarch        52/88 
+  Verifying        : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.1.x86_64   53/88 
+  Verifying        : nodejs22-libs-1:22.23.5-1.amzn2023.0.1.x86_64        54/88 
+  Verifying        : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86   55/88 
+  Verifying        : nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             56/88 
+  Verifying        : nodejs24-docs-1:24.22.3-1.amzn2023.0.1.noarch        57/88 
+  Verifying        : nodejs24-full-i18n-1:24.22.3-1.amzn2023.0.1.x86_64   58/88 
+  Verifying        : nodejs24-libs-1:24.22.3-1.amzn2023.0.1.x86_64        59/88 
+  Verifying        : nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.no   60/88 
+  Verifying        : openssl-1:3.5.8-1.amzn2023.0.4.x86_64                61/88 
+  Verifying        : pam-1.5.1-8.amzn2023.0.8.x86_64                      62/88 
+  Verifying        : pixman-0.43.4-1.amzn2023.0.4.x86_64                  63/88 
+  Verifying        : policycoreutils-3.4-6.amzn2023.0.3.x86_64            64/88 
+  Verifying        : procps-ng-3.3.17-1.amzn2023.0.2.x86_64               65/88 
+  Verifying        : qrencode-libs-4.1.1-2.amzn2023.0.2.x86_64            66/88 
+  Verifying        : rpm-plugin-selinux-4.16.1.3-29.amzn2023.0.10.x86_6   67/88 
+  Verifying        : selinux-policy-38.1.76-1.amzn2023.0.3.noarch         68/88 
+  Verifying        : selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noa   69/88 
+  Verifying        : shadow-utils-2:4.9-12.amzn2023.0.4.x86_64            70/88 
+  Verifying        : systemd-252.23-15.amzn2023.x86_64                    71/88 
+  Verifying        : systemd-libs-252.23-15.amzn2023.x86_64               72/88 
+  Verifying        : systemd-networkd-252.23-15.amzn2023.x86_64           73/88 
+  Verifying        : systemd-pam-252.23-15.amzn2023.x86_64                74/88 
+  Verifying        : systemd-resolved-252.23-15.amzn2023.x86_64           75/88 
+  Verifying        : tar-2:1.34-1.amzn2023.0.4.x86_64                     76/88 
+  Verifying        : tomcat-native-2.0.16-1.amzn2023.0.1.x86_64           77/88 
+  Verifying        : tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             78/88 
+  Verifying        : tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   79/88 
+  Verifying        : tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   80/88 
+  Verifying        : tomcat10-lib-1:10.1.61-1.amzn2023.0.1.noarch         81/88 
+  Verifying        : tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   82/88 
+  Verifying        : util-linux-2.37.4-1.amzn2023.0.7.x86_64              83/88 
+  Verifying        : util-linux-core-2.37.4-1.amzn2023.0.7.x86_64         84/88 
+  Verifying        : which-2.21-26.amzn2023.0.2.x86_64                    85/88 
+  Verifying        : xkeyboard-config-2.41-1.amzn2023.0.1.noarch          86/88 
+  Verifying        : xml-common-0.6.3-56.amzn2023.0.2.noarch              87/88 
+  Verifying        : xz-5.2.5-9.amzn2023.0.2.x86_64                       88/88 
+
+Installed:
+  alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64                                        
+  apr-1.7.5-1.amzn2023.0.4.x86_64                                               
+  cairo-1.18.0-4.amzn2023.0.3.x86_64                                            
+  chkconfig-1.15-2.amzn2023.0.2.x86_64                                          
+  cracklib-2.9.6-27.amzn2023.0.2.x86_64                                         
+  cryptsetup-libs-2.6.1-1.amzn2023.0.1.x86_64                                   
+  dbus-1:1.12.28-1.amzn2023.0.1.x86_64                                          
+  dbus-broker-32-1.amzn2023.0.2.x86_64                                          
+  dbus-common-1:1.12.28-1.amzn2023.0.1.noarch                                   
+  dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch                                 
+  dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch                            
+  dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch                                
+  device-mapper-1.02.185-1.amzn2023.0.6.x86_64                                  
+  device-mapper-libs-1.02.185-1.amzn2023.0.6.x86_64                             
+  diffutils-3.8-1.amzn2023.0.2.x86_64                                           
+  ecj-1:4.23-1.amzn2023.0.4.noarch                                              
+  findutils-1:4.8.0-2.amzn2023.0.2.x86_64                                       
+  fontconfig-2.13.94-2.amzn2023.0.2.x86_64                                      
+  fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch                               
+  freetype-2.13.2-5.amzn2023.0.2.x86_64                                         
+  google-noto-fonts-common-20240401-1.amzn2023.0.2.noarch                       
+  google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.noarch                      
+  graphite2-1.3.14-7.amzn2023.0.3.x86_64                                        
+  gzip-1.12-1.amzn2023.0.1.x86_64                                               
+  harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                                          
+  java-17-amazon-corretto-devel-1:17.0.21.1.2-1.amzn2023.1.x86_64               
+  java-17-amazon-corretto-headless-1:17.0.21.1.2-1.amzn2023.1.x86_64            
+  javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarch                           
+  javapackages-tools-6.0.0-7.amzn2023.0.6.noarch                                
+  kmod-libs-29-2.amzn2023.0.6.x86_64                                            
+  langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch                             
+  libX11-1.8.10-2.amzn2023.0.3.x86_64                                           
+  libX11-common-1.8.10-2.amzn2023.0.3.noarch                                    
+  libXau-1.0.11-6.amzn2023.0.1.x86_64                                           
+  libXext-1.3.6-1.amzn2023.0.1.x86_64                                           
+  libXrender-0.9.11-6.amzn2023.0.2.x86_64                                       
+  libargon2-20171227-9.amzn2023.0.2.x86_64                                      
+  libbrotli-1.1.0-1.amzn2023.0.2.x86_64                                         
+  libdb-5.3.28-49.amzn2023.0.2.x86_64                                           
+  libeconf-0.7.9-1.amzn2023.0.1.x86_64                                          
+  libfdisk-2.37.4-1.amzn2023.0.7.x86_64                                         
+  libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64                                     
+  libpng-2:1.6.37-10.amzn2023.0.13.x86_64                                       
+  libpwquality-1.4.4-6.amzn2023.0.2.x86_64                                      
+  libseccomp-2.5.3-1.amzn2023.0.2.x86_64                                        
+  libselinux-utils-3.4-5.amzn2023.0.2.x86_64                                    
+  libsemanage-3.4-5.amzn2023.0.2.x86_64                                         
+  libutempter-1.2.1-4.amzn2023.0.2.x86_64                                       
+  libxcb-1.17.0-1.amzn2023.0.1.x86_64                                           
+  libxkbcommon-1.6.0-2.amzn2023.0.1.x86_64                                      
+  nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64                                      
+  nodejs22-docs-1:22.23.5-1.amzn2023.0.1.noarch                                 
+  nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.1.x86_64                            
+  nodejs22-libs-1:22.23.5-1.amzn2023.0.1.x86_64                                 
+  nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86_64                         
+  nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64                                      
+  nodejs24-docs-1:24.22.3-1.amzn2023.0.1.noarch                                 
+  nodejs24-full-i18n-1:24.22.3-1.amzn2023.0.1.x86_64                            
+  nodejs24-libs-1:24.22.3-1.amzn2023.0.1.x86_64                                 
+  nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.noarch                        
+  openssl-1:3.5.8-1.amzn2023.0.4.x86_64                                         
+  pam-1.5.1-8.amzn2023.0.8.x86_64                                               
+  pixman-0.43.4-1.amzn2023.0.4.x86_64                                           
+  policycoreutils-3.4-6.amzn2023.0.3.x86_64                                     
+  procps-ng-3.3.17-1.amzn2023.0.2.x86_64                                        
+  qrencode-libs-4.1.1-2.amzn2023.0.2.x86_64                                     
+  rpm-plugin-selinux-4.16.1.3-29.amzn2023.0.10.x86_64                           
+  selinux-policy-38.1.76-1.amzn2023.0.3.noarch                                  
+  selinux-policy-targeted-38.1.76-1.amzn2023.0.3.noarch                         
+  shadow-utils-2:4.9-12.amzn2023.0.4.x86_64                                     
+  systemd-252.23-15.amzn2023.x86_64                                             
+  systemd-libs-252.23-15.amzn2023.x86_64                                        
+  systemd-networkd-252.23-15.amzn2023.x86_64                                    
+  systemd-pam-252.23-15.amzn2023.x86_64                                         
+  systemd-resolved-252.23-15.amzn2023.x86_64                                    
+  tar-2:1.34-1.amzn2023.0.4.x86_64                                              
+  tomcat-native-2.0.16-1.amzn2023.0.1.x86_64                                    
+  tomcat10-1:10.1.61-1.amzn2023.0.1.noarch                                      
+  tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarch                           
+  tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noarch                          
+  tomcat10-lib-1:10.1.61-1.amzn2023.0.1.noarch                                  
+  tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.noarch                      
+  util-linux-2.37.4-1.amzn2023.0.7.x86_64                                       
+  util-linux-core-2.37.4-1.amzn2023.0.7.x86_64                                  
+  which-2.21-26.amzn2023.0.2.x86_64                                             
+  xkeyboard-config-2.41-1.amzn2023.0.1.noarch                                   
+  xml-common-0.6.3-56.amzn2023.0.2.noarch                                       
+  xz-5.2.5-9.amzn2023.0.2.x86_64                                                
+
+Complete!

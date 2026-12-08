@@ -1,0 +1,1 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "cp", "/tmp/openssl-probe.py", "tech-notes-al23-20261204:/tmp/openssl-probe.py"]

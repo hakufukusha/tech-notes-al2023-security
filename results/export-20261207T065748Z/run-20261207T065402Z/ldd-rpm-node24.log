@@ -1,0 +1,11 @@
+$ ["ldd", "/usr/bin/node-24"]
+	linux-vdso.so.1 (0x00007fff921bb000)
+	libnode.so.137 => /lib64/libnode.so.137 (0x0000730051167000)
+	libc.so.6 => /lib64/libc.so.6 (0x0000730050f5c000)
+	libcrypto.so.3 => /lib64/libcrypto.so.3 (0x0000730050985000)
+	libssl.so.3 => /lib64/libssl.so.3 (0x000073005088a000)
+	libstdc++.so.6 => /lib64/libstdc++.so.6 (0x0000730050624000)
+	libm.so.6 => /lib64/libm.so.6 (0x0000730050549000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x000073005051b000)
+	/lib64/ld-linux-x86-64.so.2 (0x000073005537b000)
+	libz.so.1 => /lib64/libz.so.1 (0x0000730050501000)

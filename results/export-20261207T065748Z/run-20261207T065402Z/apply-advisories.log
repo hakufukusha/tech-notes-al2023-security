@@ -1,0 +1,177 @@
+$ ["dnf", "upgrade-minimal", "-y", "--releasever=2023.12.20261204", "--advisory=ALAS2023-2026-3578", "--advisory=ALAS2023-2026-3566", "--advisory=ALAS2023-2026-3560", "--advisory=ALAS2023-2026-3514"]
+Last metadata expiration check: 0:03:00 ago on Mon Dec  7 06:54:23 2026.
+Dependencies resolved.
+=============================================================================================
+ Package                        Arch    Version                            Repository    Size
+=============================================================================================
+Upgrading:
+ nodejs22                       x86_64  1:22.23.5-1.amzn2023.0.2           amazonlinux   55 k
+ nodejs22-docs                  noarch  1:22.23.5-1.amzn2023.0.2           amazonlinux  9.1 M
+ nodejs22-full-i18n             x86_64  1:22.23.5-1.amzn2023.0.2           amazonlinux  8.9 M
+ nodejs22-libs                  x86_64  1:22.23.5-1.amzn2023.0.2           amazonlinux   21 M
+ nodejs22-npm                   x86_64  1:10.9.9-1.22.23.5.1.amzn2023.0.2  amazonlinux  2.0 M
+ nodejs24                       x86_64  1:24.23.0-1.amzn2023.0.1           amazonlinux   58 k
+ nodejs24-docs                  noarch  1:24.23.0-1.amzn2023.0.1           amazonlinux   11 M
+ nodejs24-full-i18n             x86_64  1:24.23.0-1.amzn2023.0.1           amazonlinux  8.9 M
+ nodejs24-libs                  x86_64  1:24.23.0-1.amzn2023.0.1           amazonlinux   20 M
+ nodejs24-npm                   noarch  1:11.21.3-1.24.23.0.1.amzn2023.0.1 amazonlinux  2.2 M
+ openssl                        x86_64  1:3.5.8-1.amzn2023.0.5             amazonlinux  1.4 M
+ openssl-fips-provider-latest   x86_64  1:3.5.8-1.amzn2023.0.5             amazonlinux  835 k
+ openssl-libs                   x86_64  1:3.5.8-1.amzn2023.0.5             amazonlinux  2.3 M
+ tomcat10                       noarch  1:10.1.62-1.amzn2023.0.1           amazonlinux   95 k
+ tomcat10-el-5.0-api            noarch  1:10.1.62-1.amzn2023.0.1           amazonlinux  110 k
+ tomcat10-jsp-3.1-api           noarch  1:10.1.62-1.amzn2023.0.1           amazonlinux   77 k
+ tomcat10-lib                   noarch  1:10.1.62-1.amzn2023.0.1           amazonlinux  7.3 M
+ tomcat10-servlet-6.0-api       noarch  1:10.1.62-1.amzn2023.0.1           amazonlinux  361 k
+
+Transaction Summary
+=============================================================================================
+Upgrade  18 Packages
+
+Total download size: 94 M
+Downloading Packages:
+(1/18): nodejs22-22.23.5-1.amzn2023.0.2.x86_64. 1.4 MB/s |  55 kB     00:00    
+(2/18): nodejs22-full-i18n-22.23.5-1.amzn2023.0  14 MB/s | 8.9 MB     00:00    
+(3/18): nodejs22-docs-22.23.5-1.amzn2023.0.2.no  12 MB/s | 9.1 MB     00:00    
+(4/18): nodejs24-24.23.0-1.amzn2023.0.1.x86_64. 137 kB/s |  58 kB     00:00    
+(5/18): nodejs22-npm-10.9.9-1.22.23.5.1.amzn202 2.6 MB/s | 2.0 MB     00:00    
+(6/18): nodejs22-libs-22.23.5-1.amzn2023.0.2.x8 8.9 MB/s |  21 MB     00:02    
+(7/18): nodejs24-full-i18n-24.23.0-1.amzn2023.0 8.4 MB/s | 8.9 MB     00:01    
+(8/18): nodejs24-docs-24.23.0-1.amzn2023.0.1.no 8.5 MB/s |  11 MB     00:01    
+(9/18): openssl-3.5.8-1.amzn2023.0.5.x86_64.rpm 4.6 MB/s | 1.4 MB     00:00    
+(10/18): nodejs24-npm-11.21.3-1.24.23.0.1.amzn2 5.2 MB/s | 2.2 MB     00:00    
+(11/18): nodejs24-libs-24.23.0-1.amzn2023.0.1.x  25 MB/s |  20 MB     00:00    
+(12/18): openssl-fips-provider-latest-3.5.8-1.a 2.5 MB/s | 835 kB     00:00    
+(13/18): openssl-libs-3.5.8-1.amzn2023.0.5.x86_ 8.2 MB/s | 2.3 MB     00:00    
+(14/18): tomcat10-10.1.62-1.amzn2023.0.1.noarch 213 kB/s |  95 kB     00:00    
+(15/18): tomcat10-el-5.0-api-10.1.62-1.amzn2023 252 kB/s | 110 kB     00:00    
+(16/18): tomcat10-jsp-3.1-api-10.1.62-1.amzn202 182 kB/s |  77 kB     00:00    
+(17/18): tomcat10-lib-10.1.62-1.amzn2023.0.1.no  12 MB/s | 7.3 MB     00:00    
+(18/18): tomcat10-servlet-6.0-api-10.1.62-1.amz 542 kB/s | 361 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                            20 MB/s |  94 MB     00:04     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Upgrading        : tomcat10-servlet-6.0-api-1:10.1.62-1.amzn2023.0.1.    1/36 
+  Running scriptlet: tomcat10-servlet-6.0-api-1:10.1.62-1.amzn2023.0.1.    1/36 
+  Upgrading        : tomcat10-el-5.0-api-1:10.1.62-1.amzn2023.0.1.noarc    2/36 
+  Running scriptlet: tomcat10-el-5.0-api-1:10.1.62-1.amzn2023.0.1.noarc    2/36 
+  Upgrading        : nodejs24-docs-1:24.23.0-1.amzn2023.0.1.noarch         3/36 
+  Upgrading        : nodejs22-docs-1:22.23.5-1.amzn2023.0.2.noarch         4/36 
+  Upgrading        : tomcat10-jsp-3.1-api-1:10.1.62-1.amzn2023.0.1.noar    5/36 
+  Running scriptlet: tomcat10-jsp-3.1-api-1:10.1.62-1.amzn2023.0.1.noar    5/36 
+  Upgrading        : tomcat10-lib-1:10.1.62-1.amzn2023.0.1.noarch          6/36 
+  Upgrading        : openssl-libs-1:3.5.8-1.amzn2023.0.5.x86_64            7/36 
+  Upgrading        : openssl-fips-provider-latest-1:3.5.8-1.amzn2023.0.    8/36 
+  Upgrading        : nodejs22-libs-1:22.23.5-1.amzn2023.0.2.x86_64         9/36 
+  Upgrading        : nodejs24-libs-1:24.23.0-1.amzn2023.0.1.x86_64        10/36 
+  Upgrading        : nodejs24-full-i18n-1:24.23.0-1.amzn2023.0.1.x86_64   11/36 
+  Upgrading        : nodejs24-npm-1:11.21.3-1.24.23.0.1.amzn2023.0.1.no   12/36 
+  Upgrading        : nodejs24-1:24.23.0-1.amzn2023.0.1.x86_64             13/36 
+  Running scriptlet: nodejs24-1:24.23.0-1.amzn2023.0.1.x86_64             13/36 
+INFO: registered node-24 in the alternatives
+
+  Upgrading        : openssl-1:3.5.8-1.amzn2023.0.5.x86_64                14/36 
+  Upgrading        : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.2.x86_64   15/36 
+  Upgrading        : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.2.x86   16/36 
+  Upgrading        : nodejs22-1:22.23.5-1.amzn2023.0.2.x86_64             17/36 
+  Running scriptlet: nodejs22-1:22.23.5-1.amzn2023.0.2.x86_64             17/36 
+INFO: registered node-22 in the alternatives
+
+  Running scriptlet: tomcat10-1:10.1.62-1.amzn2023.0.1.noarch             18/36 
+  Upgrading        : tomcat10-1:10.1.62-1.amzn2023.0.1.noarch             18/36 
+  Running scriptlet: tomcat10-1:10.1.62-1.amzn2023.0.1.noarch             18/36 
+  Cleanup          : nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64             19/36 
+  Running scriptlet: nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64             19/36 
+  Cleanup          : openssl-1:3.5.8-1.amzn2023.0.4.x86_64                20/36 
+  Cleanup          : nodejs22-libs-1:22.23.5-1.amzn2023.0.1.x86_64        21/36 
+  Cleanup          : nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             22/36 
+  Running scriptlet: nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             22/36 
+  Cleanup          : nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.no   23/36 
+  Running scriptlet: nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.no   23/36 
+INFO: refreshed alternatives auto mode for node after removing nodejs24-npm
+
+  Cleanup          : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86   24/36 
+  Running scriptlet: nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86   24/36 
+INFO: refreshed alternatives auto mode for node after removing nodejs22-npm
+
+  Running scriptlet: tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             25/36 
+  Cleanup          : tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             25/36 
+  Running scriptlet: tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             25/36 
+  Cleanup          : nodejs24-libs-1:24.22.3-1.amzn2023.0.1.x86_64        26/36 
+  Cleanup          : tomcat10-lib-1:10.1.61-1.amzn2023.0.1.noarch         27/36 
+  Cleanup          : tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   28/36 
+  Running scriptlet: tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   28/36 
+  Cleanup          : openssl-fips-provider-latest-1:3.5.8-1.amzn2023.0.   29/36 
+  Cleanup          : tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   30/36 
+  Running scriptlet: tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   30/36 
+  Cleanup          : tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   31/36 
+  Running scriptlet: tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   31/36 
+  Cleanup          : nodejs22-docs-1:22.23.5-1.amzn2023.0.1.noarch        32/36 
+  Cleanup          : nodejs24-docs-1:24.22.3-1.amzn2023.0.1.noarch        33/36 
+  Cleanup          : nodejs24-full-i18n-1:24.22.3-1.amzn2023.0.1.x86_64   34/36 
+  Cleanup          : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.1.x86_64   35/36 
+  Cleanup          : openssl-libs-1:3.5.8-1.amzn2023.0.4.x86_64           36/36 
+  Running scriptlet: openssl-libs-1:3.5.8-1.amzn2023.0.4.x86_64           36/36 
+  Verifying        : nodejs22-1:22.23.5-1.amzn2023.0.2.x86_64              1/36 
+  Verifying        : nodejs22-1:22.23.5-1.amzn2023.0.1.x86_64              2/36 
+  Verifying        : nodejs22-docs-1:22.23.5-1.amzn2023.0.2.noarch         3/36 
+  Verifying        : nodejs22-docs-1:22.23.5-1.amzn2023.0.1.noarch         4/36 
+  Verifying        : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.2.x86_64    5/36 
+  Verifying        : nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.1.x86_64    6/36 
+  Verifying        : nodejs22-libs-1:22.23.5-1.amzn2023.0.2.x86_64         7/36 
+  Verifying        : nodejs22-libs-1:22.23.5-1.amzn2023.0.1.x86_64         8/36 
+  Verifying        : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.2.x86    9/36 
+  Verifying        : nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.1.x86   10/36 
+  Verifying        : nodejs24-1:24.23.0-1.amzn2023.0.1.x86_64             11/36 
+  Verifying        : nodejs24-1:24.22.3-1.amzn2023.0.1.x86_64             12/36 
+  Verifying        : nodejs24-docs-1:24.23.0-1.amzn2023.0.1.noarch        13/36 
+  Verifying        : nodejs24-docs-1:24.22.3-1.amzn2023.0.1.noarch        14/36 
+  Verifying        : nodejs24-full-i18n-1:24.23.0-1.amzn2023.0.1.x86_64   15/36 
+  Verifying        : nodejs24-full-i18n-1:24.22.3-1.amzn2023.0.1.x86_64   16/36 
+  Verifying        : nodejs24-libs-1:24.23.0-1.amzn2023.0.1.x86_64        17/36 
+  Verifying        : nodejs24-libs-1:24.22.3-1.amzn2023.0.1.x86_64        18/36 
+  Verifying        : nodejs24-npm-1:11.21.3-1.24.23.0.1.amzn2023.0.1.no   19/36 
+  Verifying        : nodejs24-npm-1:11.19.1-1.24.22.3.1.amzn2023.0.1.no   20/36 
+  Verifying        : openssl-1:3.5.8-1.amzn2023.0.5.x86_64                21/36 
+  Verifying        : openssl-1:3.5.8-1.amzn2023.0.4.x86_64                22/36 
+  Verifying        : openssl-fips-provider-latest-1:3.5.8-1.amzn2023.0.   23/36 
+  Verifying        : openssl-fips-provider-latest-1:3.5.8-1.amzn2023.0.   24/36 
+  Verifying        : openssl-libs-1:3.5.8-1.amzn2023.0.5.x86_64           25/36 
+  Verifying        : openssl-libs-1:3.5.8-1.amzn2023.0.4.x86_64           26/36 
+  Verifying        : tomcat10-1:10.1.62-1.amzn2023.0.1.noarch             27/36 
+  Verifying        : tomcat10-1:10.1.61-1.amzn2023.0.1.noarch             28/36 
+  Verifying        : tomcat10-el-5.0-api-1:10.1.62-1.amzn2023.0.1.noarc   29/36 
+  Verifying        : tomcat10-el-5.0-api-1:10.1.61-1.amzn2023.0.1.noarc   30/36 
+  Verifying        : tomcat10-jsp-3.1-api-1:10.1.62-1.amzn2023.0.1.noar   31/36 
+  Verifying        : tomcat10-jsp-3.1-api-1:10.1.61-1.amzn2023.0.1.noar   32/36 
+  Verifying        : tomcat10-lib-1:10.1.62-1.amzn2023.0.1.noarch         33/36 
+  Verifying        : tomcat10-lib-1:10.1.61-1.amzn2023.0.1.noarch         34/36 
+  Verifying        : tomcat10-servlet-6.0-api-1:10.1.62-1.amzn2023.0.1.   35/36 
+  Verifying        : tomcat10-servlet-6.0-api-1:10.1.61-1.amzn2023.0.1.   36/36 
+
+Upgraded:
+  nodejs22-1:22.23.5-1.amzn2023.0.2.x86_64                                      
+  nodejs22-docs-1:22.23.5-1.amzn2023.0.2.noarch                                 
+  nodejs22-full-i18n-1:22.23.5-1.amzn2023.0.2.x86_64                            
+  nodejs22-libs-1:22.23.5-1.amzn2023.0.2.x86_64                                 
+  nodejs22-npm-1:10.9.9-1.22.23.5.1.amzn2023.0.2.x86_64                         
+  nodejs24-1:24.23.0-1.amzn2023.0.1.x86_64                                      
+  nodejs24-docs-1:24.23.0-1.amzn2023.0.1.noarch                                 
+  nodejs24-full-i18n-1:24.23.0-1.amzn2023.0.1.x86_64                            
+  nodejs24-libs-1:24.23.0-1.amzn2023.0.1.x86_64                                 
+  nodejs24-npm-1:11.21.3-1.24.23.0.1.amzn2023.0.1.noarch                        
+  openssl-1:3.5.8-1.amzn2023.0.5.x86_64                                         
+  openssl-fips-provider-latest-1:3.5.8-1.amzn2023.0.5.x86_64                    
+  openssl-libs-1:3.5.8-1.amzn2023.0.5.x86_64                                    
+  tomcat10-1:10.1.62-1.amzn2023.0.1.noarch                                      
+  tomcat10-el-5.0-api-1:10.1.62-1.amzn2023.0.1.noarch                           
+  tomcat10-jsp-3.1-api-1:10.1.62-1.amzn2023.0.1.noarch                          
+  tomcat10-lib-1:10.1.62-1.amzn2023.0.1.noarch                                  
+  tomcat10-servlet-6.0-api-1:10.1.62-1.amzn2023.0.1.noarch                      
+
+Complete!

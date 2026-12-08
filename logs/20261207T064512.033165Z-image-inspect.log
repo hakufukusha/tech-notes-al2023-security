@@ -1,0 +1,42 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "image", "inspect", "public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0"]
+[
+    {
+        "Id": "sha256:b67d516f17990501f1ffbbe970716053e41adb82e0b0ddf52dfffe39a6908605",
+        "RepoTags": [
+            "public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0"
+        ],
+        "RepoDigests": [
+            "public.ecr.aws/amazonlinux/amazonlinux@sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7"
+        ],
+        "Parent": "",
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-20T00:37:37.437192762Z",
+        "DockerVersion": "",
+        "Author": "",
+        "Config": {
+            "AttachStdin": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "/bin/bash"
+            ],
+            "Image": "public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0",
+            "WorkingDir": "/"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 167337984,
+        "VirtualSize": 167337984,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:4c966afce00d7a979890a12c8a485ba1304dca2e5cf86b58bbd63f2e6be931fe"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "0001-01-01T00:00:00Z"
+        }
+    }
+]
+

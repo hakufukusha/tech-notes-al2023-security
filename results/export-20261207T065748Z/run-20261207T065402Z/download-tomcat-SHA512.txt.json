@@ -1,0 +1,8 @@
+{
+  "url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.61/bin/apache-tomcat-10.1.61.tar.gz.sha512",
+  "source": "previous-attempt-local-cache",
+  "checked_utc": "2026-12-07T06:54:12.579203+00:00",
+  "bytes": 158,
+  "sha256": "107582374dc2a07fe6f3dd61c4663ad02157b5f24702e179af46bc876e6fd3a5",
+  "sha512": "c190240227a10e0e15b37971da1501e1d0533d472ae526bd0609f6538da9aebd006c382d70c00a5ca5f007e02d8036cbfd3bc3bd6eeb8abf4ed636475a0a8cb5"
+}

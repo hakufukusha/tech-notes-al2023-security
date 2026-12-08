@@ -1,0 +1,14 @@
+# Local-only editorial material and retained originals.
+/article/
+/scripts/build_article.py
+/results/existing-assets-review.json
+/results/delivery-qa.json
+/sources/*.html
+/sources/*.raw
+/al2023-security-evidence.zip
+/ARCHIVE_SHA256.txt
+/local-delivery-20261207.zip
+/PUBLICATION_RECEIPT.json
+.DS_Store
+__pycache__/
+*.pyc

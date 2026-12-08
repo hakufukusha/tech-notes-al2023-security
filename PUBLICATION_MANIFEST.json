@@ -1,0 +1,25 @@
+{
+  "release": "v1.0.0",
+  "repository": "https://github.com/hakufukusha/tech-notes-al2023-security",
+  "measurement_date_jst": "2026-12-07",
+  "publication_prepared_date_jst": "2026-12-08",
+  "completed_run": "results/export-20261207T065748Z/run-20261207T065402Z",
+  "scientific_files_preserved_byte_for_byte": 136,
+  "executed_code_sha256": {
+    "experiment.py": "d4870a37c250dcaf74b49bcb1086d87150772a45af506f94b86043cc3a5f124c",
+    "node-probe.cjs": "d5a031d10380d1e31a322c972de475af89c3516c64db7c78b5e76c6788521257",
+    "openssl-probe.py": "64521f0c25becb11b831ffe96be66538a316357bec05590c572ae5edd68c003d"
+  },
+  "scope": "Original lab code, logs, measured results, official-source URLs/recorded hashes, advisory HTTP headers and reproducibility instructions.",
+  "local_only": [
+    "article/",
+    "scripts/build_article.py",
+    "results/existing-assets-review.json",
+    "results/delivery-qa.json",
+    "sources/*.html",
+    "sources/*.raw",
+    "local-delivery-20261207.zip"
+  ],
+  "source_manifest_note": "The manifest records the original local captures, including raw page names. Raw full-page captures remain local and are not files in this public package.",
+  "integrity_note": "SHA256SUMS.txt lists the public package, excluding itself and release ZIP checksum files."
+}

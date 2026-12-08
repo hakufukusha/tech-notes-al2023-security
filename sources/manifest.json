@@ -1,0 +1,173 @@
+[
+  {
+    "file": "docs-deterministic.raw",
+    "url": "https://docs.aws.amazon.com/linux/al2023/ug/deterministic-upgrades-usage.html",
+    "sha256": "fa1cc1bd3371342fa83f2c27fddc62722124f37ced55411f03e3e764caccc7d8",
+    "bytes": 35673,
+    "file_write_completed_utc": "2026-12-07T06:41:06.240551+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "docs-security-inplace.raw",
+    "url": "https://docs.aws.amazon.com/linux/al2023/ug/security-inplace-update.html",
+    "sha256": "c040e17d535333a6ecd8ad1bacbe403b961ed2c8ae3bd5cf25429be9adbe8f58",
+    "bytes": 21565,
+    "file_write_completed_utc": "2026-12-07T06:41:06.233027+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "docs-updates.raw",
+    "url": "https://docs.aws.amazon.com/linux/al2023/ug/managing-repos-os-updates.html",
+    "sha256": "9fdf3e1024ee848c68d9f6bfc588795e18b78a50716dfade4ded9dd9c15cb362",
+    "bytes": 101261,
+    "file_write_completed_utc": "2026-12-07T06:41:06.248354+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "docs-alas.raw",
+    "url": "https://docs.aws.amazon.com/linux/al2023/ug/alas.html",
+    "sha256": "ff9d78893db26e5caa0f8fa00f46279a34ba1789d4e0a66af9f61f269804fe66",
+    "bytes": 38388,
+    "file_write_completed_utc": "2026-12-07T06:41:06.229826+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "al2023-release-20261204.html",
+    "url": "https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes-2023.12.20261204.html",
+    "sha256": "941259a4e311359adc491e1d6a7af2635337dba914846d83424b9252ffc27fe0",
+    "bytes": 90852,
+    "file_write_completed_utc": "2026-12-07T06:42:50.884810+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "docs-nodejs.html",
+    "url": "https://docs.aws.amazon.com/linux/al2023/ug/nodejs.html",
+    "sha256": "27bd59d97523fdb9e88e5783952a738ad20439528829f0f2c28aaf56360fa8aa",
+    "bytes": 15222,
+    "file_write_completed_utc": "2026-12-07T06:52:11.337617+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "tomcat-security-10.html",
+    "url": "https://tomcat.apache.org/security-10.html",
+    "sha256": "d2f38757a6886addaf0ef62a0e26f8a0298a2a666c0b795ddf864ace5877b93d",
+    "bytes": 134949,
+    "file_write_completed_utc": "2026-12-07T06:52:11.145858+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "openssl-3.5-notes.html",
+    "url": "https://openssl-library.org/news/openssl-3.5-notes/",
+    "sha256": "4071cc54e3f98458c859010d1f2e505721f68eb6cf8def7ad53d39ec3ee19e60",
+    "bytes": 57232,
+    "file_write_completed_utc": "2026-12-07T06:52:11.326269+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "openssl-version-api.html",
+    "url": "https://docs.openssl.org/3.5/man3/OpenSSL_version/",
+    "sha256": "2adcc4e915f5fca4f0d94ad3997d6fbf517776a29ebe29c7dced298c348bf0eb",
+    "bytes": 1086011,
+    "file_write_completed_utc": "2026-12-07T07:05:57.277019+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "lima-release.raw",
+    "url": "https://api.github.com/repos/lima-vm/lima/releases/latest",
+    "sha256": "9414e581e676e634daeb812906186eee5ad0e62c4fcabfc848a5edab5eaf07b8",
+    "bytes": 41991,
+    "file_write_completed_utc": "2026-12-07T06:41:07.972611+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "lab infrastructure provenance"
+  },
+  {
+    "file": "lima-SHA256SUMS",
+    "url": "https://github.com/lima-vm/lima/releases/download/v2.3.0/SHA256SUMS",
+    "sha256": "5f9eaa93d2b58986273347d0f139b95f8fb87f117d98897760dee8d5b9d45ca6",
+    "bytes": 1485,
+    "file_write_completed_utc": "2026-12-07T06:41:28.887212+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "lab infrastructure provenance"
+  },
+  {
+    "file": "ALAS2023-2026-3578.html",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3578.html",
+    "sha256": "8e89840b5cf3b5e037edefbae824dbec54d0c75d488dc08f58401200eea12e31",
+    "bytes": 10667,
+    "file_write_completed_utc": "2026-12-07T06:39:59.055017+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3578.headers",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3578.html",
+    "sha256": "948a5ba4a0944ea75281e28b9581c0f9e50c513ae08a74e6dc3919476ba485c6",
+    "bytes": 1125,
+    "file_write_completed_utc": "2026-12-07T06:39:59.053319+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3566.html",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3566.html",
+    "sha256": "53c72546d2674c25002b9c8a1eaf7d43b60cf98b7d21971716c210ff25179f5d",
+    "bytes": 14307,
+    "file_write_completed_utc": "2026-12-07T06:39:59.268167+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3566.headers",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3566.html",
+    "sha256": "d07e18ad8277e68527b02d74826d972fd009eaccb91f9b6eef027c36097d4d58",
+    "bytes": 1125,
+    "file_write_completed_utc": "2026-12-07T06:39:59.265245+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3560.html",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3560.html",
+    "sha256": "104efdd850319dda55cb66e18c665c80f37f3c0e1b2c63940d5aaa2df96ca676",
+    "bytes": 26278,
+    "file_write_completed_utc": "2026-12-07T06:39:59.286408+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3560.headers",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3560.html",
+    "sha256": "39d46235e73e3971ba1e486c94b07cf3f01404ea4bf8fbafe2682018aebff744",
+    "bytes": 1125,
+    "file_write_completed_utc": "2026-12-07T06:39:59.282597+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3514.html",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3514.html",
+    "sha256": "57a7991d8e4c7a7a85458102f0658393c38524dce49c59c6e54114cf34e9b930",
+    "bytes": 21132,
+    "file_write_completed_utc": "2026-12-07T06:39:59.268835+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  },
+  {
+    "file": "ALAS2023-2026-3514.headers",
+    "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3514.html",
+    "sha256": "6dc87abf64c8624594abd188f8d8edf1a57ba299a98de9cddc5fe3415fbdbe4b",
+    "bytes": 1125,
+    "file_write_completed_utc": "2026-12-07T06:39:59.265889+00:00",
+    "timestamp_note": "File mtime after retrieval, not an exact HTTP request start timestamp",
+    "role": "primary vendor/developer source"
+  }
+]

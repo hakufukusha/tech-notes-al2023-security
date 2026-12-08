@@ -1,0 +1,216 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "exec", "tech-notes-al23-20261204", "rpm", "-q", "--changelog", "openssl"]
+* Mon Nov 30 2026 Swathi Panneer Selvam <swatcat@amazon.com> - 3.5.8-1.amzn2023.0.5
+- Fix CVE-2026-35190, CVE-2026-84785, CVE-2026-84786, CVE-2026-88822, CVE-2026-88823, CVE-2026-95691, CVE-2026-95692, CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, CVE-2026-121482
+
+* Fri Oct 30 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.8-1.amzn2023.0.4
+- FIPS: Handle SP 800-90B health test false positives without entering the error state
+
+* Wed Sep 30 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.8-1.amzn2023.0.3
+- Fixes:
+  - CVE-2026-35189
+  - CVE-2026-35191
+  - CVE-2026-42772
+  - CVE-2026-54872
+  - CVE-2026-54873
+  - CVE-2026-72897
+  - CVE-2026-75804
+  - CVE-2026-75805
+  - CVE-2026-75806
+  - CVE-2026-84782
+  - CVE-2026-84784
+
+* Tue Sep 15 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.8-1.amzn2023.0.2
+- FIPS Lab Review - Revert upstream patch - FIPS: key gen PCT tests no longer
+  cause FIPS provider to enter a unrecoverable error state.
+
+* Tue Sep 01 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.8-1.amzn2023.0.1
+- Resolve additional FIPS Lab findings
+- Rebase OpenSSL to 3.5.8
+ - Fixes:
+   - CVE-2026-14457
+   - CVE-2026-18798
+   - CVE-2026-54874
+   - CVE-2026-63072
+   - CVE-2026-63073
+   - CVE-2026-63074
+   - CVE-2026-63075
+   - CVE-2026-63076
+   - CVE-2026-75803
+
+* Tue Aug 25 2026 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.8-1
+- Rebase to OpenSSL 3.5.8
+  Resolves: RHEL-242942
+  Resolves: RHEL-246259
+  Resolves: RHEL-246288
+  Resolves: RHEL-246320
+  Resolves: RHEL-246440
+  Resolves: RHEL-246444
+  Resolves: RHEL-246448
+  Resolves: RHEL-246452
+  Resolves: RHEL-246456
+
+* Wed Aug 19 2026 Wangshu Li <wangsli@amazon.com> - 3.5.7-2.amzn2023.0.2
+- Fix CVE-2026-14456 and add upstream regression test
+
+* Thu Aug 13 2026 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.7-3
+- In FIPS mode when neither FIPS provider nor FIPS provider configuration is
+  present, OpenSSL silently falls back to the default provider.
+  Resolves: RHEL-239862
+
+* Thu Jul 16 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.7-2.amzn2023.0.1
+- Rebase to OpenSSL v3.5.7 from C9s
+- Resolve FIPS Lab findings
+
+* Tue Jul 07 2026 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.7-2
+- Backport https://github.com/openssl/openssl/pull/31818
+  Resolves: RHEL-192424
+
+* Fri Jun 12 2026 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.7-1
+- Rebase to OpenSSL 3.5.7
+  Resolves: RHEL-179700
+  Resolves: RHEL-179695
+  Resolves: RHEL-179692
+  Resolves: RHEL-179687
+  Resolves: RHEL-179677
+  Resolves: RHEL-179660
+  Resolves: RHEL-179634
+  Resolves: RHEL-179555
+  Resolves: RHEL-179551
+  Resolves: RHEL-179548
+  Resolves: RHEL-179543
+  Resolves: RHEL-179540
+  Resolves: RHEL-179284
+  Resolves: RHEL-179275
+
+* Wed May 13 2026 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.5-3
+- Fix CVE-2026-28390
+  Resolves: RHEL-165870
+
+* Thu Apr 09 2026 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.5-2
+- Fix CVE-2026-31790
+  Resolves: RHEL-161586
+
+* Thu Apr 09 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.5-1.amzn2023.0.5
+- Fixes:
+ - CVE-2026-7383
+ - CVE-2026-9076
+ - CVE-2026-34180
+ - CVE-2026-34181
+ - CVE-2026-34182
+ - CVE-2026-34183
+ - CVE-2026-42764
+ - CVE-2026-42766
+ - CVE-2026-42767
+ - CVE-2026-42768
+ - CVE-2026-42769
+ - CVE-2026-42770
+ - CVE-2026-45445
+ - CVE-2026-45446
+ - CVE-2026-45447
+
+* Mon Apr 06 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.5-1.amzn2023.0.4
+- Fixes:
+  - CVE-2026-28387
+  - CVE-2026-28388
+  - CVE-2026-28389
+  - CVE-2026-28390
+  - CVE-2026-31790
+
+* Mon Mar 23 2026 Gideon Sylvester Amoah <gsamoah@amazon.com> - 3.5.5-1.amzn2023.0.3
+- Fix CVE-2026-2673: Fix group tuple handling in DEFAULT expansion
+
+* Thu Mar 12 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.5-1.amzn2023.0.2
+- Rebuild openssl-3.5.5 for release
+
+* Wed Feb 25 2026 Stephen A. Zarkos <szarkos@amazon.com> - 3.5.5-1.amzn2023.0.1
+- Rebase OpenSSL to 3.5.5
+
+* Tue Jan 27 2026 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.5-1
+- Rebase to OpenSSL 3.5.5
+  Resolves: RHEL-136895
+  Resolves: RHEL-142004
+  Resolves: RHEL-142012
+  Resolves: RHEL-142020
+  Resolves: RHEL-142024
+  Resolves: RHEL-142028
+  Resolves: RHEL-142032
+  Resolves: RHEL-142036
+  Resolves: RHEL-142040
+  Resolves: RHEL-142044
+  Resolves: RHEL-142048
+  Resolves: RHEL-142052
+  Resolves: RHEL-142056
+
+* Thu Oct 23 2025 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.1-6
+- Fix CVE-2025-9230
+  Resolves: RHEL-115928
+
+* Fri Sep 05 2025 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.1-5
+- Fix globally disabled LTO
+  Related: RHEL-111633
+
+* Thu Aug 28 2025 Pavol Žáčik <pzacik@redhat.com> - 1:3.5.1-4
+- Make openssl speed test signatures without errors
+  Resolves: RHEL-95502
+- Build tests in check and without LTO
+  Resolves: RHEL-111633
+
+* Thu Jul 17 2025 Simo Sorce <simo@redhat.com> - 1:3.5.1-3
+- Add custom define to disable symbol versioning in downstream patched code
+  Also add stricter Suggests for openssl-fips-provider
+  Resolves: RHEL-104236
+- Fix Requires/Provider to fix default install of fips providers
+  Resolves: RHEL-104856
+
+* Wed Jul 16 2025 Simo Sorce <simo@redhat.com> - 1:3.5.1-2
+- Move fips.so to a seprate subpackage
+  Reverts FIPS self test for SLH-DSA
+  Add Suggests to try to prefer the openssl-fips-provider package
+  over the fips-provider-next package by default
+  Revolves: RHEL-102408
+  Related: RHEL-80854
+
+* Tue Jul 01 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.1-1
+- Rebasing to OpenSSL 3.5.1
+  Resolves: RHEL-97797
+  Resolves: RHEL-98723
+  Resolves: RHEL-99352
+
+* Mon Jun 02 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.0-4
+- Compact patches for better maintainability
+  Related: RHEL-80854
+- Make hybrid MLKEM work with our FIPS provider (3.0.7)
+  Resolves: RHEL-95239
+
+* Thu May 22 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.0-3
+- Fix regressions caused by rebase to OpenSSL 3.5
+  Related: RHEL-80854
+
+* Fri May 02 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.0-2
+- OpenSSL ignores "rh-allow-sha1-signatures = yes" option on RHEL-9
+  Resolves: RHEL-88910
+- PKCS#12 should not default to pbmac1 in FIPS mode in RHEL-9
+  Resolves: RHEL-88912
+- Fix `openssl speed` running in FIPS mode
+  Resolves: RHEL-89860
+- pkeyutl ecdsa signature with sha1 shouldn't work by default
+  Resolves: RHEL-89861
+- Expose settable params for EVP_SKEY
+  Resolves: RHEL-89862
+- Restore RHEL9-style indicators defines
+  Resolves: RHEL-89859
+- Enable sslkeylog support
+  Resolves: RHEL-90854
+
+* Wed Apr 16 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.5.0-1
+- Rebasing OpenSSL to 3.5
+  Resolves: RHEL-80854
+  Resolves: RHEL-50208
+  Resolves: RHEL-50210
+  Resolves: RHEL-50211
+  Resolves: RHEL-85954
+
+* Wed Jan 29 2025 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1:3.2.2-7
+- RFC7250 handshakes with unauthenticated servers don't abort as expected (CVE-2024-12797)
+  Resolves: RHEL-76756
+

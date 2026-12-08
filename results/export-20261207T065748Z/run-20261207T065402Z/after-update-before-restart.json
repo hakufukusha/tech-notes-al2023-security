@@ -1,0 +1,278 @@
+{
+  "timestamp_utc": "2026-12-07T06:57:36.013537+00:00",
+  "rpm": {
+    "nodejs22": "1:22.23.5-1.amzn2023.0.2.x86_64",
+    "nodejs22-libs": "1:22.23.5-1.amzn2023.0.2.x86_64",
+    "nodejs24": "1:24.23.0-1.amzn2023.0.1.x86_64",
+    "nodejs24-libs": "1:24.23.0-1.amzn2023.0.1.x86_64",
+    "openssl": "1:3.5.8-1.amzn2023.0.5.x86_64",
+    "openssl-libs": "1:3.5.8-1.amzn2023.0.5.x86_64",
+    "tomcat10": "1:10.1.62-1.amzn2023.0.1.noarch",
+    "tomcat10-lib": "1:10.1.62-1.amzn2023.0.1.noarch"
+  },
+  "files": {
+    "/usr/bin/node-22": {
+      "path": "/usr/bin/node-22",
+      "realpath": "/usr/bin/node-22",
+      "sha256": "7c4456034f3aa4b6dee190c4c50ada7c63958b10024300d5644333fc8a823205",
+      "inode": 272864,
+      "device": 42,
+      "size": 28040
+    },
+    "/usr/bin/node-24": {
+      "path": "/usr/bin/node-24",
+      "realpath": "/usr/bin/node-24",
+      "sha256": "a1a2f60f85f2802002539dba650cac28ebf130729fa4cbf6078ee156195ba092",
+      "inode": 275189,
+      "device": 42,
+      "size": 27976
+    },
+    "/usr/lib64/libnode.so.127": {
+      "path": "/usr/lib64/libnode.so.127",
+      "realpath": "/usr/lib64/libnode.so.127",
+      "sha256": "a09fc17fc958d169859bf0cc9cff2d562394b57d2f2fc7f867a02bf2f32a921f",
+      "inode": 270603,
+      "device": 42,
+      "size": 82561808
+    },
+    "/usr/lib64/libnode.so.137": {
+      "path": "/usr/lib64/libnode.so.137",
+      "realpath": "/usr/lib64/libnode.so.137",
+      "sha256": "8b77a2beeca40cd1ad55983f39309d28b86f025e16b3b49c32c6e84228b39091",
+      "inode": 270608,
+      "device": 42,
+      "size": 70621512
+    },
+    "/usr/lib64/libcrypto.so.3": {
+      "path": "/usr/lib64/libcrypto.so.3",
+      "realpath": "/usr/lib64/libcrypto.so.3.5.8",
+      "sha256": "faacf60a6cea55d011fe69e93aa172252524a0565fce0743ebfbfdf2f29f6a06",
+      "inode": 270600,
+      "device": 42,
+      "size": 6233024
+    },
+    "/usr/lib64/libssl.so.3": {
+      "path": "/usr/lib64/libssl.so.3",
+      "realpath": "/usr/lib64/libssl.so.3.5.8",
+      "sha256": "c71c8b8d27bfc423988e7efc1a9fb80db5159010fb3dcc5c926da6710531a854",
+      "inode": 270602,
+      "device": 42,
+      "size": 1048352
+    },
+    "/usr/share/java/tomcat10/catalina.jar": {
+      "path": "/usr/share/java/tomcat10/catalina.jar",
+      "realpath": "/usr/share/java/tomcat10/catalina.jar",
+      "sha256": "b9d7a05a14a4adb867d710b7a5255f77416d31445f7a53bfe982e76a3289234d",
+      "inode": 270524,
+      "device": 42,
+      "size": 1873601
+    },
+    "/lab/manual/node-v24.22.1-linux-x64/bin/node": {
+      "path": "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+      "realpath": "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+      "sha256": "e32e2d16081cf644f88392934288086e7662529d0d43277c34f7aad2207cfafb",
+      "inode": 524306,
+      "device": 42,
+      "size": 126879696
+    },
+    "/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar": {
+      "path": "/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar",
+      "realpath": "/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar",
+      "sha256": "0f87ec145f60de25a4eae67b5e8bff03b05ecbefd95166c9f0006cdcb51745a7",
+      "inode": 530347,
+      "device": 42,
+      "size": 1878462
+    }
+  },
+  "processes": {
+    "node22-rpm": {
+      "pid": 339,
+      "start_ticks": "64505",
+      "response": {
+        "pid": 339,
+        "node": "v22.23.5",
+        "openssl": "3.5.8",
+        "execPath": "/usr/bin/node-22",
+        "node_shared_openssl": true
+      },
+      "exe_link": "/usr/bin/node-22 (deleted)",
+      "executable": {
+        "path": "/proc/339/exe",
+        "realpath": "/usr/bin/node-22 (deleted)",
+        "sha256": "540a90717e659a08a8dd46505e1d6c20d4cee11ea9dca4095aa1807153a18e2f",
+        "inode": 275157,
+        "device": 42,
+        "size": 28040
+      },
+      "relevant_maps": [
+        "5bca9c99a000-5bca9c99b000 r--p 00000000 00:2a 275157                     /usr/bin/node-22 (deleted)",
+        "5bca9c99b000-5bca9c99f000 r-xp 00001000 00:2a 275157                     /usr/bin/node-22 (deleted)",
+        "5bca9c99f000-5bca9c9a0000 r--p 00005000 00:2a 275157                     /usr/bin/node-22 (deleted)",
+        "5bca9c9a0000-5bca9c9a1000 r--p 00005000 00:2a 275157                     /usr/bin/node-22 (deleted)",
+        "5bca9c9a1000-5bca9c9a2000 rw-p 00006000 00:2a 275157                     /usr/bin/node-22 (deleted)",
+        "7c7228582000-7c72285a4000 r--p 00000000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7c72285a4000-7c7228645000 r-xp 00022000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7c7228645000-7c722866f000 r--p 000c3000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7c722866f000-7c7228679000 r--p 000ed000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7c7228679000-7c722867d000 rw-p 000f7000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7c722867d000-7c7228759000 r--p 00000000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7c7228759000-7c7228ab2000 r-xp 000dc000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7c7228ab2000-7c7228bd7000 r--p 00435000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7c7228bd7000-7c7228c4e000 r--p 0055a000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7c7228c4e000-7c7228c51000 rw-p 005d1000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7c7228f28000-7c7229a4d000 r--p 00000000 00:2a 271999                     /usr/lib64/libnode.so.127 (deleted)",
+        "7c7229a4d000-7c722c82c000 r-xp 00b25000 00:2a 271999                     /usr/lib64/libnode.so.127 (deleted)",
+        "7c722c82c000-7c722dc21000 r--p 03904000 00:2a 271999                     /usr/lib64/libnode.so.127 (deleted)",
+        "7c722dc21000-7c722dd36000 r--p 04cf9000 00:2a 271999                     /usr/lib64/libnode.so.127 (deleted)",
+        "7c722dd36000-7c722dd60000 rw-p 04e0e000 00:2a 271999                     /usr/lib64/libnode.so.127 (deleted)"
+      ],
+      "commandline": "/usr/bin/node-22 /tmp/node-probe.cjs 19081 "
+    },
+    "node24-rpm": {
+      "pid": 340,
+      "start_ticks": "64505",
+      "response": {
+        "pid": 340,
+        "node": "v24.22.3",
+        "openssl": "3.5.8",
+        "execPath": "/usr/bin/node-24",
+        "node_shared_openssl": true
+      },
+      "exe_link": "/usr/bin/node-24 (deleted)",
+      "executable": {
+        "path": "/proc/340/exe",
+        "realpath": "/usr/bin/node-24 (deleted)",
+        "sha256": "043b1dbd05562c34e866be755e64bb169576697a6584d0d7e48a498771eeb4ba",
+        "inode": 277383,
+        "device": 42,
+        "size": 27976
+      },
+      "relevant_maps": [
+        "00400000-00401000 r--p 00000000 00:2a 277383                             /usr/bin/node-24 (deleted)",
+        "00401000-00405000 r-xp 00001000 00:2a 277383                             /usr/bin/node-24 (deleted)",
+        "00405000-00406000 r--p 00005000 00:2a 277383                             /usr/bin/node-24 (deleted)",
+        "00406000-00407000 r--p 00005000 00:2a 277383                             /usr/bin/node-24 (deleted)",
+        "00407000-00408000 rw-p 00006000 00:2a 277383                             /usr/bin/node-24 (deleted)",
+        "7ef8c6bad000-7ef8c6bcf000 r--p 00000000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7ef8c6bcf000-7ef8c6c70000 r-xp 00022000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7ef8c6c70000-7ef8c6c9a000 r--p 000c3000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7ef8c6c9a000-7ef8c6ca4000 r--p 000ed000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7ef8c6ca4000-7ef8c6ca8000 rw-p 000f7000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "7ef8c6ca8000-7ef8c6d84000 r--p 00000000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7ef8c6d84000-7ef8c70dd000 r-xp 000dc000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7ef8c70dd000-7ef8c7202000 r--p 00435000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7ef8c7202000-7ef8c7279000 r--p 0055a000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7ef8c7279000-7ef8c727c000 rw-p 005d1000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7ef8c748a000-7ef8c792f000 r--p 00000000 00:2a 275180                     /usr/lib64/libnode.so.137 (deleted)",
+        "7ef8c792f000-7ef8ca036000 r-xp 004a5000 00:2a 275180                     /usr/lib64/libnode.so.137 (deleted)",
+        "7ef8ca036000-7ef8cb559000 r--p 02bac000 00:2a 275180                     /usr/lib64/libnode.so.137 (deleted)",
+        "7ef8cb559000-7ef8cb640000 r--p 040cf000 00:2a 275180                     /usr/lib64/libnode.so.137 (deleted)",
+        "7ef8cb640000-7ef8cb663000 rw-p 041b6000 00:2a 275180                     /usr/lib64/libnode.so.137 (deleted)"
+      ],
+      "commandline": "/usr/bin/node-24 /tmp/node-probe.cjs 19082 "
+    },
+    "node24-manual": {
+      "pid": 341,
+      "start_ticks": "64506",
+      "response": {
+        "pid": 341,
+        "node": "v24.22.1",
+        "openssl": "3.5.9",
+        "execPath": "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "node_shared_openssl": false
+      },
+      "exe_link": "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+      "executable": {
+        "path": "/proc/341/exe",
+        "realpath": "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "sha256": "e32e2d16081cf644f88392934288086e7662529d0d43277c34f7aad2207cfafb",
+        "inode": 524306,
+        "device": 42,
+        "size": 126879696
+      },
+      "relevant_maps": [
+        "00400000-0074d000 r--p 00000000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "0074d000-03077000 r-xp 0034d000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "03200000-03201000 r-xp 02e00000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "03201000-06b80000 r--p 02e01000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "06b81000-06b85000 r--p 06780000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node",
+        "06b85000-06bac000 rw-p 06784000 00:2a 524306                             /lab/manual/node-v24.22.1-linux-x64/bin/node"
+      ],
+      "commandline": "/lab/manual/node-v24.22.1-linux-x64/bin/node /tmp/node-probe.cjs 19083 "
+    },
+    "openssl": {
+      "pid": 342,
+      "start_ticks": "64506",
+      "response": {
+        "pid": 342,
+        "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+        "python_ssl": "OpenSSL 3.5.8 25 Aug 2026"
+      },
+      "exe_link": "/usr/bin/python3.9",
+      "executable": {
+        "path": "/proc/342/exe",
+        "realpath": "/usr/bin/python3.9",
+        "sha256": "3c58373edd608bba49e1c76909242455e41d80ff2479045c0b53a7782e007de2",
+        "inode": 263017,
+        "device": 42,
+        "size": 15744
+      },
+      "relevant_maps": [
+        "736346d01000-736346d23000 r--p 00000000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "736346d23000-736346dc4000 r-xp 00022000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "736346dc4000-736346dee000 r--p 000c3000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "736346dee000-736346df8000 r--p 000ed000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "736346df8000-736346dfc000 rw-p 000f7000 00:2a 264263                     /usr/lib64/libssl.so.3.5.8 (deleted)",
+        "73634704b000-736347127000 r--p 00000000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "736347127000-736347480000 r-xp 000dc000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "736347480000-7363475a5000 r--p 00435000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "7363475a5000-73634761c000 r--p 0055a000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)",
+        "73634761c000-73634761f000 rw-p 005d1000 00:2a 264114                     /usr/lib64/libcrypto.so.3.5.8 (deleted)"
+      ],
+      "commandline": "/usr/bin/python3 /tmp/openssl-probe.py 19084 "
+    },
+    "tomcat-rpm": {
+      "pid": 343,
+      "start_ticks": "64507",
+      "response": {
+        "pid": 343,
+        "server": "Apache Tomcat/10.1.61",
+        "java": "17.0.21.1"
+      },
+      "exe_link": "/usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java",
+      "executable": {
+        "path": "/proc/343/exe",
+        "realpath": "/usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java",
+        "sha256": "6f1a58fcdad7f6df2533982a1be9f60728c5b9171f59a4fd3bca0f0f9c0d917c",
+        "inode": 280744,
+        "device": 42,
+        "size": 16984
+      },
+      "relevant_maps": [],
+      "commandline": "/usr/bin/java -Xms32m -Xmx128m -Dcatalina.home=/usr/share/tomcat10 -Dcatalina.base=/lab/tomcat-rpm -Djava.io.tmpdir=/lab/tomcat-rpm/temp -cp /usr/share/tomcat10/bin/bootstrap.jar:/usr/share/tomcat10/bin/tomcat-juli.jar org.apache.catalina.startup.Bootstrap start "
+    },
+    "tomcat-manual": {
+      "pid": 344,
+      "start_ticks": "64508",
+      "response": {
+        "pid": 344,
+        "server": "Apache Tomcat/10.1.61",
+        "java": "17.0.21.1"
+      },
+      "exe_link": "/usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java",
+      "executable": {
+        "path": "/proc/344/exe",
+        "realpath": "/usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java",
+        "sha256": "6f1a58fcdad7f6df2533982a1be9f60728c5b9171f59a4fd3bca0f0f9c0d917c",
+        "inode": 280744,
+        "device": 42,
+        "size": 16984
+      },
+      "relevant_maps": [],
+      "commandline": "/usr/bin/java -Xms32m -Xmx128m -Dcatalina.home=/lab/manual/apache-tomcat-10.1.61 -Dcatalina.base=/lab/tomcat-manual -Djava.io.tmpdir=/lab/tomcat-manual/temp -cp /lab/manual/apache-tomcat-10.1.61/bin/bootstrap.jar:/lab/manual/apache-tomcat-10.1.61/bin/tomcat-juli.jar org.apache.catalina.startup.Bootstrap start "
+    }
+  },
+  "boot_id": "e64d39a4-98a7-4108-a74c-2704a9b68c27",
+  "release": "system-release-2023.12.20261120-0.amzn2023.noarch\n",
+  "override": null
+}

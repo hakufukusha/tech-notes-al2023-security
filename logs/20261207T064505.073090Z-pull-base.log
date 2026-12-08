@@ -1,0 +1,136 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "pull", "public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0"]
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 1.5 s	total:   0.0 B	(0.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 1.5 s	total:   0.0 B	(0.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	waiting    	|[32m[0m--------------------------------------|	
+   └──manifest-sha256:b14db410c8ceff4337	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 2.4 s	total:   0.0 B	(0.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	waiting    	|[32m[0m--------------------------------------|	
+   └──manifest-sha256:b14db410c8ceff4337	waiting    	|[32m[0m--------------------------------------|	
+      └──config-sha256:b67d516f17990501f	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 2.6 s	total:   0.0 B	(0.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	waiting    	|[32m[0m--------------------------------------|	
+      └──config-sha256:b67d516f17990501f	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 2.7 s	total:  770.0 	(290.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──config-sha256:b67d516f17990501f	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 2.7 s	total:  1.3 Ki	(488.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	waiting    	|[32m[0m--------------------------------------|	
+      └──layer-sha256:88cafb2c9567db642a	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 2.8 s	total:  1.3 Ki	(460.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	waiting    	|[32m[0m--------------------------------------|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 3.0 s	total:  1.9 Ki	(663.0 B/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	downloading	|[32m++++[0m----------------------------------|	 6.0 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 3.3 s	total:  6.0 Mi	(1.8 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	downloading	|[32m+++++++++++[0m---------------------------|	16.0 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 3.6 s	total:  16.0 M	(4.5 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	downloading	|[32m++++++++++++++++++++++[0m----------------|	31.0 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 3.9 s	total:  31.0 M	(8.0 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	downloading	|[32m+++++++++++++++++++++++++++++[0m---------|	41.0 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 4.2 s	total:  41.0 M	(9.9 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m[0m--------------------------------------|	64.0 KiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 4.5 s	total:  65.9 K	(14.8 KiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m++++[0m----------------------------------|	 6.5 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 4.8 s	total:  6.5 Mi	(1.4 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m++++++++++++[0m--------------------------|	17.5 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 5.1 s	total:  17.5 M	(3.5 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m++++++++++++++++++++[0m------------------|	27.8 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 5.4 s	total:  27.8 M	(5.2 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m++++++++++++++++++++++++[0m--------------|	33.1 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 5.7 s	total:  33.1 M	(5.9 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m+++++++++++++++++++++++++++++[0m---------|	40.1 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 6.0 s	total:  40.1 M	(6.7 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracting 	|[32m++++++++++++++++++++++++++++++++++[0m----|	47.9 MiB/52.0 MiB	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 6.3 s	total:  47.9 M	(7.7 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	fetching image content	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracted  	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 6.6 s	total:  52.0 M	(7.9 MiB/s)	
+public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0	saved	
+└──index-sha256:5c38fd85b00ce8c094315d9b	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+   └──manifest-sha256:b14db410c8ceff4337	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      ├──config-sha256:b67d516f17990501f	complete   	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+      └──layer-sha256:88cafb2c9567db642a	extracted  	|[32m++++++++++++++++++++++++++++++++++++++[0m|	
+application/vnd.docker.distribution.manifest.list.v2+json sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7
+Pulling from OCI Registry (public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0)	elapsed: 6.6 s	total:  52.0 M	(7.8 MiB/s)	

@@ -1,0 +1,8 @@
+{
+  "url": "https://nodejs.org/dist/v24.22.1/SHASUMS256.txt",
+  "source": "previous-attempt-local-cache",
+  "checked_utc": "2026-12-07T06:54:02.750153+00:00",
+  "bytes": 3171,
+  "sha256": "fdfbffc969c0f604beff0124d409b33a43b53f5c681d6220f80023e0d6df9dc4",
+  "sha512": "eb32eef5ef4552593e64dbb01afca05b9fc1e53fa7a744406f1f0402b5f9ad09d760bdf48c1c34833ba25f95410e22098c5ae553b9806b31b905b32cdf3f73a1"
+}

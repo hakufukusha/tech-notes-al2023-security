@@ -1,0 +1,29 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "info"]
+Client:
+ Namespace:	tech-notes-al23
+ Debug Mode:	false
+
+Server:
+ Server Version: v2.4.2
+ Storage Driver: overlayfs
+ Logging Driver: json-file
+ Cgroup Driver: systemd
+ Cgroup Version: 2
+ Plugins:
+  Log:     fluentd journald json-file none syslog
+  Storage: native overlayfs stargz
+ Security Options:
+  apparmor
+  seccomp
+   Profile: builtin
+  cgroupns
+ Kernel Version:   6.8.0-147-generic
+ Operating System: Ubuntu 24.04.5 LTS
+ OSType:           linux
+ Architecture:     x86_64
+ CPUs:             2
+ Total Memory:     2.901GiB
+ Name:             lima-al23-lab
+ ID:               5c73bb21-8154-4d0f-a89b-24f9af156aea
+
+WARNING: IPv4 forwarding is disabled

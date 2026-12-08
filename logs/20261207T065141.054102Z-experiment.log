@@ -1,0 +1,19 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "exec", "tech-notes-al23-20261204", "python3", "-u", "/tmp/experiment.py"]
+initial-release
+os
+repo-before
+packages-before
+rpm-signature-key
+manual-rpm-ownership
+Traceback (most recent call last):
+  File "/tmp/experiment.py", line 186, in <module>
+    try: main()
+  File "/tmp/experiment.py", line 135, in main
+    cmd('manual-rpm-ownership',['rpm','-qf',str(NODE),str(MANUAL_TC/'lib/catalina.jar')],ok=(0,1))
+  File "/tmp/experiment.py", line 19, in cmd
+    if p.returncode not in ok: raise RuntimeError(str(r)+'\n'+p.stdout[-2500:])
+RuntimeError: {'name': 'manual-rpm-ownership', 'command': ['rpm', '-qf', '/lab/manual/node-v24.22.1-linux-x64/bin/node', '/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar'], 'started_utc': '2026-12-07T06:53:10.525835+00:00', 'ended_utc': '2026-12-07T06:53:10.535798+00:00', 'elapsed_seconds': 0.01, 'exit_code': 2}
+file /lab/manual/node-v24.22.1-linux-x64/bin/node is not owned by any package
+file /lab/manual/apache-tomcat-10.1.61/lib/catalina.jar is not owned by any package
+
+time="2026-12-07T15:53:10+09:00" level=fatal msg="exec failed with exit code 1"

@@ -1,0 +1,2 @@
+$ ["/usr/bin/node-24", "-p", "JSON.stringify({node:process.version,openssl:process.versions.openssl})"]
+{"node":"v24.23.0","openssl":"3.5.8"}

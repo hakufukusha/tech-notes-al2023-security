@@ -1,0 +1,9 @@
+$ ["ldd", "/lab/manual/node-v24.22.1-linux-x64/bin/node"]
+	linux-vdso.so.1 (0x00007ffda4994000)
+	libdl.so.2 => /lib64/libdl.so.2 (0x000078a21dd4b000)
+	libstdc++.so.6 => /lib64/libstdc++.so.6 (0x000078a21dae7000)
+	libm.so.6 => /lib64/libm.so.6 (0x000078a21da0c000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x000078a21d9de000)
+	libpthread.so.0 => /lib64/libpthread.so.0 (0x000078a21d9d7000)
+	libc.so.6 => /lib64/libc.so.6 (0x000078a21d7cc000)
+	/lib64/ld-linux-x86-64.so.2 (0x000078a21dd55000)

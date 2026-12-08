@@ -1,0 +1,16 @@
+$ ["dnf", "repolist", "-v"]
+DNF version: 4.14.0
+cachedir: /var/cache/dnf
+Last metadata expiration check: 0:03:25 ago on Mon Dec  7 06:54:23 2026.
+Repo-id            : amazonlinux
+Repo-name          : Amazon Linux 2023 repository
+Repo-revision      : 1796330021
+Repo-updated       : Thu Dec  3 20:33:41 2026
+Repo-pkgs          : 41849
+Repo-available-pkgs: 41849
+Repo-size          : 199 G
+Repo-mirrors       : https://cdn.amazonlinux.com/al2023/core/mirrors/2023.12.20261204/x86_64/mirror.list
+Repo-baseurl       : https://cdn.amazonlinux.com/al2023/core/guids/88b759cd138c92f82e519161b155d2df2d2b04fb0ada8134e3bef45193ed1f6d/x86_64/ (0 more)
+Repo-expire        : 172800 second(s) (last: Mon Dec  7 06:54:23 2026)
+Repo-filename      : /etc/yum.repos.d/amazonlinux.repo
+Total packages: 41849

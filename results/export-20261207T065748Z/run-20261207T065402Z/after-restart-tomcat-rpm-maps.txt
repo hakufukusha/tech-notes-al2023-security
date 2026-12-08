@@ -1,0 +1,254 @@
+f8000000-fa000000 rw-p 00000000 00:00 0 
+fa000000-ffe00000 ---p 00000000 00:00 0 
+ffe00000-ffe75000 rw-p 00c6e000 00:2a 282876                             /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/classes.jsa
+ffe75000-fff00000 rw-p 00000000 00:00 0 
+fff00000-fff77000 rw-p 00bf7000 00:2a 282876                             /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/classes.jsa
+fff77000-100000000 rw-p 00000000 00:00 0 
+5fea682fd000-5fea682fe000 r--p 00000000 00:2a 280744                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java
+5fea682fe000-5fea682ff000 r-xp 00001000 00:2a 280744                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java
+5fea682ff000-5fea68300000 r--p 00002000 00:2a 280744                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java
+5fea68300000-5fea68301000 r--p 00002000 00:2a 280744                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java
+5fea68301000-5fea68302000 rw-p 00003000 00:2a 280744                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/bin/java
+5fea81020000-5fea81067000 rw-p 00000000 00:00 0                          [heap]
+76e808000000-76e808021000 rw-p 00000000 00:00 0 
+76e808021000-76e80c000000 ---p 00000000 00:00 0 
+76e810000000-76e8107fe000 rw-p 00000000 00:00 0 
+76e8107fe000-76e814000000 ---p 00000000 00:00 0 
+76e814000000-76e8147b8000 rw-p 00000000 00:00 0 
+76e8147b8000-76e818000000 ---p 00000000 00:00 0 
+76e818000000-76e818021000 rw-p 00000000 00:00 0 
+76e818021000-76e81c000000 ---p 00000000 00:00 0 
+76e81c000000-76e81c021000 rw-p 00000000 00:00 0 
+76e81c021000-76e820000000 ---p 00000000 00:00 0 
+76e820000000-76e8202e3000 rw-p 00000000 00:00 0 
+76e8202e3000-76e824000000 ---p 00000000 00:00 0 
+76e824000000-76e824021000 rw-p 00000000 00:00 0 
+76e824021000-76e828000000 ---p 00000000 00:00 0 
+76e828000000-76e828021000 rw-p 00000000 00:00 0 
+76e828021000-76e82c000000 ---p 00000000 00:00 0 
+76e82f000000-76e82f3f0000 rw-p 00000000 00:00 0 
+76e82f3f0000-76e82f5b0000 rw-p 00000000 00:00 0 
+76e82f5b0000-76e82f6f0000 rw-p 00000000 00:00 0 
+76e82f6f0000-76e82f8f0000 rw-p 00000000 00:00 0 
+76e82f8f0000-76e82faf0000 rw-p 00000000 00:00 0 
+76e82faf0000-76e82fbf0000 rw-p 00000000 00:00 0 
+76e82fbf0000-76e830250000 rw-p 00000000 00:00 0 
+76e830250000-76e833000000 ---p 00000000 00:00 0 
+76e833000000-76e833450000 rw-p 00001000 00:2a 282876                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/classes.jsa
+76e833450000-76e833bbf000 rw-p 00451000 00:2a 282876                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/classes.jsa
+76e833bbf000-76e834000000 ---p 00000000 00:00 0 
+76e834000000-76e834030000 rw-p 00000000 00:00 0 
+76e834030000-76e834090000 rw-p 00000000 00:00 0 
+76e834090000-76e8340b0000 rw-p 00000000 00:00 0 
+76e8340b0000-76e834160000 rw-p 00000000 00:00 0 
+76e834160000-76e834180000 ---p 00000000 00:00 0 
+76e834180000-76e834240000 rw-p 00000000 00:00 0 
+76e834240000-76e874000000 ---p 00000000 00:00 0 
+76e874000000-76e874021000 rw-p 00000000 00:00 0 
+76e874021000-76e878000000 ---p 00000000 00:00 0 
+76e878000000-76e878021000 rw-p 00000000 00:00 0 
+76e878021000-76e87c000000 ---p 00000000 00:00 0 
+76e87c000000-76e87c021000 rw-p 00000000 00:00 0 
+76e87c021000-76e880000000 ---p 00000000 00:00 0 
+76e882000000-76e884000000 rw-p 00000000 00:00 0 
+76e884000000-76e884021000 rw-p 00000000 00:00 0 
+76e884021000-76e888000000 ---p 00000000 00:00 0 
+76e888000000-76e888021000 rw-p 00000000 00:00 0 
+76e888021000-76e88c000000 ---p 00000000 00:00 0 
+76e88c000000-76e88c021000 rw-p 00000000 00:00 0 
+76e88c021000-76e890000000 ---p 00000000 00:00 0 
+76e890f00000-76e890f04000 ---p 00000000 00:00 0 
+76e890f04000-76e891000000 rw-p 00000000 00:00 0 
+76e891000000-76e891004000 ---p 00000000 00:00 0 
+76e891004000-76e891100000 rw-p 00000000 00:00 0 
+76e891100000-76e891104000 ---p 00000000 00:00 0 
+76e891104000-76e891200000 rw-p 00000000 00:00 0 
+76e891200000-76e891204000 ---p 00000000 00:00 0 
+76e891204000-76e891300000 rw-p 00000000 00:00 0 
+76e891300000-76e891304000 ---p 00000000 00:00 0 
+76e891304000-76e891400000 rw-p 00000000 00:00 0 
+76e891400000-76e891930000 rwxp 00000000 00:00 0 
+76e891930000-76e898938000 ---p 00000000 00:00 0 
+76e898938000-76e898ba8000 rwxp 00000000 00:00 0 
+76e898ba8000-76e898ec7000 ---p 00000000 00:00 0 
+76e898ec7000-76e899137000 rwxp 00000000 00:00 0 
+76e899137000-76e8a0400000 ---p 00000000 00:00 0 
+76e8a04cd000-76e8a8000000 r--s 00000000 00:2a 282867                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/modules
+76e8a8000000-76e8a8762000 rw-p 00000000 00:00 0 
+76e8a8762000-76e8ac000000 ---p 00000000 00:00 0 
+76e8ac07d000-76e8ac081000 ---p 00000000 00:00 0 
+76e8ac081000-76e8ac17d000 rw-p 00000000 00:00 0 
+76e8ac17d000-76e8ac181000 ---p 00000000 00:00 0 
+76e8ac181000-76e8ac27d000 rw-p 00000000 00:00 0 
+76e8ac27d000-76e8ac281000 ---p 00000000 00:00 0 
+76e8ac281000-76e8ac37d000 rw-p 00000000 00:00 0 
+76e8ac37d000-76e8ac381000 ---p 00000000 00:00 0 
+76e8ac381000-76e8ac47d000 rw-p 00000000 00:00 0 
+76e8ac47d000-76e8ac481000 ---p 00000000 00:00 0 
+76e8ac481000-76e8ac57d000 rw-p 00000000 00:00 0 
+76e8ac57d000-76e8ac581000 ---p 00000000 00:00 0 
+76e8ac581000-76e8ac67d000 rw-p 00000000 00:00 0 
+76e8ac67d000-76e8ac681000 ---p 00000000 00:00 0 
+76e8ac681000-76e8ac77d000 rw-p 00000000 00:00 0 
+76e8ac77d000-76e8ac781000 ---p 00000000 00:00 0 
+76e8ac781000-76e8ac87d000 rw-p 00000000 00:00 0 
+76e8ac87d000-76e8ac881000 ---p 00000000 00:00 0 
+76e8ac881000-76e8ac97d000 rw-p 00000000 00:00 0 
+76e8ac97d000-76e8ac97e000 r--p 00000000 00:2a 282838                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libextnet.so
+76e8ac97e000-76e8ac97f000 r-xp 00001000 00:2a 282838                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libextnet.so
+76e8ac97f000-76e8ac980000 r--p 00002000 00:2a 282838                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libextnet.so
+76e8ac980000-76e8ac981000 r--p 00002000 00:2a 282838                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libextnet.so
+76e8ac981000-76e8ac982000 rw-p 00000000 00:00 0 
+76e8ac982000-76e8ac983000 ---p 00000000 00:00 0 
+76e8ac983000-76e8aca83000 rw-p 00000000 00:00 0 
+76e8aca83000-76e8acab4000 rw-p 00000000 00:00 0 
+76e8acab4000-76e8acab8000 ---p 00000000 00:00 0 
+76e8acab8000-76e8acbb4000 rw-p 00000000 00:00 0 
+76e8acbb4000-76e8acbb5000 ---p 00000000 00:00 0 
+76e8acbb5000-76e8accb5000 rw-p 00000000 00:00 0 
+76e8accb5000-76e8accb9000 ---p 00000000 00:00 0 
+76e8accb9000-76e8acdb5000 rw-p 00000000 00:00 0 
+76e8acdb5000-76e8acdb9000 ---p 00000000 00:00 0 
+76e8acdb9000-76e8aceb5000 rw-p 00000000 00:00 0 
+76e8aceb5000-76e8aceb9000 ---p 00000000 00:00 0 
+76e8aceb9000-76e8acfb5000 rw-p 00000000 00:00 0 
+76e8acfb5000-76e8acfb9000 ---p 00000000 00:00 0 
+76e8acfb9000-76e8ad0b5000 rw-p 00000000 00:00 0 
+76e8ad0b5000-76e8ad0b9000 ---p 00000000 00:00 0 
+76e8ad0b9000-76e8ad1b5000 rw-p 00000000 00:00 0 
+76e8ad1b5000-76e8ad1b9000 ---p 00000000 00:00 0 
+76e8ad1b9000-76e8ad2b5000 rw-p 00000000 00:00 0 
+76e8ad2b5000-76e8ad2b9000 ---p 00000000 00:00 0 
+76e8ad2b9000-76e8ad3b5000 rw-p 00000000 00:00 0 
+76e8ad3b5000-76e8ad40a000 r--p 00000000 00:2a 263561                     /usr/lib/locale/C.utf8/LC_CTYPE
+76e8ad40a000-76e8ad40e000 ---p 00000000 00:00 0 
+76e8ad40e000-76e8ad50a000 rw-p 00000000 00:00 0 
+76e8ad50a000-76e8ad50e000 ---p 00000000 00:00 0 
+76e8ad50e000-76e8ad60a000 rw-p 00000000 00:00 0 
+76e8ad60a000-76e8ad60b000 ---p 00000000 00:00 0 
+76e8ad60b000-76e8ad70b000 rw-p 00000000 00:00 0 
+76e8ad70b000-76e8ad710000 r--p 00000000 00:2a 282852                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjsvml.so
+76e8ad710000-76e8ad751000 r-xp 00005000 00:2a 282852                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjsvml.so
+76e8ad751000-76e8ad7da000 r--p 00046000 00:2a 282852                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjsvml.so
+76e8ad7da000-76e8ad7db000 r--p 000ce000 00:2a 282852                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjsvml.so
+76e8ad7db000-76e8ad7dc000 rw-p 000cf000 00:2a 282852                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjsvml.so
+76e8ad7dc000-76e8ad8f9000 rw-p 00000000 00:00 0 
+76e8ad8f9000-76e8ad8fa000 ---p 00000000 00:00 0 
+76e8ad8fa000-76e8ad9fa000 rw-p 00000000 00:00 0 
+76e8ad9fa000-76e8ad9fb000 ---p 00000000 00:00 0 
+76e8ad9fb000-76e8adafb000 rw-p 00000000 00:00 0 
+76e8adafb000-76e8adcfd000 rw-p 00000000 00:00 0 
+76e8adcfd000-76e8adcfe000 ---p 00000000 00:00 0 
+76e8adcfe000-76e8addfe000 rw-p 00000000 00:00 0 
+76e8addfe000-76e8addff000 ---p 00000000 00:00 0 
+76e8addff000-76e8adeff000 rw-p 00000000 00:00 0 
+76e8adeff000-76e8adf00000 ---p 00000000 00:00 0 
+76e8adf00000-76e8ae000000 rw-p 00000000 00:00 0 
+76e8ae000000-76e8ae080000 rw-p 00000000 00:00 0 
+76e8ae080000-76e8ae1f8000 ---p 00000000 00:00 0 
+76e8ae1f8000-76e8ae280000 rw-p 00000000 00:00 0 
+76e8ae280000-76e8ae3f8000 ---p 00000000 00:00 0 
+76e8ae3f8000-76e8ae400000 rw-p 00000000 00:00 0 
+76e8ae402000-76e8ae404000 r--p 00000000 00:2a 282856                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement_ext.so
+76e8ae404000-76e8ae407000 r-xp 00002000 00:2a 282856                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement_ext.so
+76e8ae407000-76e8ae408000 r--p 00005000 00:2a 282856                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement_ext.so
+76e8ae408000-76e8ae409000 r--p 00006000 00:2a 282856                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement_ext.so
+76e8ae409000-76e8ae40a000 rw-p 00000000 00:00 0 
+76e8ae40a000-76e8ae40c000 r--p 00000000 00:2a 282854                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement.so
+76e8ae40c000-76e8ae40d000 r-xp 00002000 00:2a 282854                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement.so
+76e8ae40d000-76e8ae40e000 r--p 00003000 00:2a 282854                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement.so
+76e8ae40e000-76e8ae40f000 r--p 00003000 00:2a 282854                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libmanagement.so
+76e8ae40f000-76e8ae410000 rw-p 00000000 00:00 0 
+76e8ae410000-76e8ae412000 r--p 00000000 00:2a 282866                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libzip.so
+76e8ae412000-76e8ae416000 r-xp 00002000 00:2a 282866                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libzip.so
+76e8ae416000-76e8ae418000 r--p 00006000 00:2a 282866                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libzip.so
+76e8ae418000-76e8ae419000 r--p 00007000 00:2a 282866                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libzip.so
+76e8ae419000-76e8ae41a000 rw-p 00000000 00:00 0 
+76e8ae41a000-76e8ae41e000 r--p 00000000 00:2a 282858                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnet.so
+76e8ae41e000-76e8ae42c000 r-xp 00004000 00:2a 282858                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnet.so
+76e8ae42c000-76e8ae430000 r--p 00012000 00:2a 282858                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnet.so
+76e8ae430000-76e8ae431000 r--p 00015000 00:2a 282858                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnet.so
+76e8ae431000-76e8ae432000 rw-p 00016000 00:2a 282858                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnet.so
+76e8ae432000-76e8ae439000 r--p 00000000 00:2a 282859                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnio.so
+76e8ae439000-76e8ae442000 r-xp 00007000 00:2a 282859                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnio.so
+76e8ae442000-76e8ae446000 r--p 00010000 00:2a 282859                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnio.so
+76e8ae446000-76e8ae447000 r--p 00014000 00:2a 282859                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnio.so
+76e8ae447000-76e8ae448000 rw-p 00015000 00:2a 282859                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libnio.so
+76e8ae448000-76e8ae449000 r--s 00000000 00:2a 264057                     /usr/lib64/gconv/gconv-modules.cache
+76e8ae449000-76e8ae45e000 rw-p 00000000 00:00 0 
+76e8ae45e000-76e8ae48d000 ---p 00000000 00:00 0 
+76e8ae48d000-76e8ae49e000 rw-p 00000000 00:00 0 
+76e8ae49e000-76e8ae4cd000 ---p 00000000 00:00 0 
+76e8ae4cd000-76e8ae4de000 rw-p 00000000 00:00 0 
+76e8ae4de000-76e8ae50d000 ---p 00000000 00:00 0 
+76e8ae50d000-76e8ae715000 rw-p 00000000 00:00 0 
+76e8ae715000-76e8ae7fb000 ---p 00000000 00:00 0 
+76e8ae7fb000-76e8ae806000 rw-p 00000000 00:00 0 
+76e8ae806000-76e8ae8e6000 ---p 00000000 00:00 0 
+76e8ae8e6000-76e8ae8eb000 rw-p 00000000 00:00 0 
+76e8ae8eb000-76e8ae8f2000 ---p 00000000 00:00 0 
+76e8ae8f2000-76e8ae8fe000 r--p 00000000 00:2a 282845                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjava.so
+76e8ae8fe000-76e8ae910000 r-xp 0000c000 00:2a 282845                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjava.so
+76e8ae910000-76e8ae916000 r--p 0001e000 00:2a 282845                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjava.so
+76e8ae916000-76e8ae917000 r--p 00024000 00:2a 282845                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjava.so
+76e8ae917000-76e8ae918000 rw-p 00025000 00:2a 282845                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjava.so
+76e8ae918000-76e8ae919000 rw-p 00000000 00:00 0 
+76e8ae919000-76e8ae921000 rw-s 00000000 00:2a 531112                     /tmp/hsperfdata_root/564
+76e8ae921000-76e8ae923000 r--p 00000000 00:2a 282848                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjimage.so
+76e8ae923000-76e8ae926000 r-xp 00002000 00:2a 282848                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjimage.so
+76e8ae926000-76e8ae927000 r--p 00005000 00:2a 282848                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjimage.so
+76e8ae927000-76e8ae928000 r--p 00006000 00:2a 282848                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjimage.so
+76e8ae928000-76e8ae929000 rw-p 00007000 00:2a 282848                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjimage.so
+76e8ae929000-76e8ae92d000 ---p 00000000 00:00 0 
+76e8ae92d000-76e8aea29000 rw-p 00000000 00:00 0 
+76e8aea29000-76e8aea2d000 r--p 00000000 00:2a 264136                     /usr/lib64/libgcc_s-14-20250110.so.1
+76e8aea2d000-76e8aea51000 r-xp 00004000 00:2a 264136                     /usr/lib64/libgcc_s-14-20250110.so.1
+76e8aea51000-76e8aea55000 r--p 00028000 00:2a 264136                     /usr/lib64/libgcc_s-14-20250110.so.1
+76e8aea55000-76e8aea56000 r--p 0002c000 00:2a 264136                     /usr/lib64/libgcc_s-14-20250110.so.1
+76e8aea56000-76e8aea57000 rw-p 00000000 00:00 0 
+76e8aea57000-76e8aea64000 r--p 00000000 00:2a 264192                     /usr/lib64/libm.so.6
+76e8aea64000-76e8aead4000 r-xp 0000d000 00:2a 264192                     /usr/lib64/libm.so.6
+76e8aead4000-76e8aeb30000 r--p 0007d000 00:2a 264192                     /usr/lib64/libm.so.6
+76e8aeb30000-76e8aeb31000 r--p 000d8000 00:2a 264192                     /usr/lib64/libm.so.6
+76e8aeb31000-76e8aeb32000 rw-p 000d9000 00:2a 264192                     /usr/lib64/libm.so.6
+76e8aeb32000-76e8aebcf000 r--p 00000000 00:2a 264265                     /usr/lib64/libstdc++.so.6.0.33
+76e8aebcf000-76e8aed07000 r-xp 0009d000 00:2a 264265                     /usr/lib64/libstdc++.so.6.0.33
+76e8aed07000-76e8aed84000 r--p 001d5000 00:2a 264265                     /usr/lib64/libstdc++.so.6.0.33
+76e8aed84000-76e8aed91000 r--p 00251000 00:2a 264265                     /usr/lib64/libstdc++.so.6.0.33
+76e8aed91000-76e8aed92000 rw-p 0025e000 00:2a 264265                     /usr/lib64/libstdc++.so.6.0.33
+76e8aed92000-76e8aed96000 rw-p 00000000 00:00 0 
+76e8aed96000-76e8aefe8000 r--p 00000000 00:2a 282879                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/libjvm.so
+76e8aefe8000-76e8afd11000 r-xp 00252000 00:2a 282879                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/libjvm.so
+76e8afd11000-76e8aff95000 r--p 00f7b000 00:2a 282879                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/libjvm.so
+76e8aff95000-76e8b004d000 r--p 011fe000 00:2a 282879                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/libjvm.so
+76e8b004d000-76e8b0082000 rw-p 012b6000 00:2a 282879                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/server/libjvm.so
+76e8b0082000-76e8b00df000 rw-p 00000000 00:00 0 
+76e8b00df000-76e8b0108000 r--p 00000000 00:2a 264102                     /usr/lib64/libc.so.6
+76e8b0108000-76e8b027e000 r-xp 00029000 00:2a 264102                     /usr/lib64/libc.so.6
+76e8b027e000-76e8b02d7000 r--p 0019f000 00:2a 264102                     /usr/lib64/libc.so.6
+76e8b02d7000-76e8b02db000 r--p 001f7000 00:2a 264102                     /usr/lib64/libc.so.6
+76e8b02db000-76e8b02dd000 rw-p 001fb000 00:2a 264102                     /usr/lib64/libc.so.6
+76e8b02dd000-76e8b02ea000 rw-p 00000000 00:00 0 
+76e8b02ea000-76e8b02ec000 r--p 00000000 00:2a 282849                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjli.so
+76e8b02ec000-76e8b02f5000 r-xp 00002000 00:2a 282849                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjli.so
+76e8b02f5000-76e8b02f8000 r--p 0000b000 00:2a 282849                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjli.so
+76e8b02f8000-76e8b02f9000 r--p 0000d000 00:2a 282849                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjli.so
+76e8b02f9000-76e8b02fa000 rw-p 0000e000 00:2a 282849                     /usr/lib/jvm/java-17-amazon-corretto.x86_64/lib/libjli.so
+76e8b02fa000-76e8b02fd000 r--p 00000000 00:2a 264285                     /usr/lib64/libz.so.1.2.11
+76e8b02fd000-76e8b030c000 r-xp 00003000 00:2a 264285                     /usr/lib64/libz.so.1.2.11
+76e8b030c000-76e8b0312000 r--p 00012000 00:2a 264285                     /usr/lib64/libz.so.1.2.11
+76e8b0312000-76e8b0313000 r--p 00018000 00:2a 264285                     /usr/lib64/libz.so.1.2.11
+76e8b0313000-76e8b0314000 rw-p 00000000 00:00 0 
+76e8b0314000-76e8b0315000 ---p 00000000 00:00 0 
+76e8b0315000-76e8b0316000 r--p 00000000 00:00 0 
+76e8b0316000-76e8b0317000 ---p 00000000 00:00 0 
+76e8b0317000-76e8b0319000 rw-p 00000000 00:00 0 
+76e8b0319000-76e8b031b000 r--p 00000000 00:2a 264079                     /usr/lib64/ld-linux-x86-64.so.2
+76e8b031b000-76e8b0343000 r-xp 00002000 00:2a 264079                     /usr/lib64/ld-linux-x86-64.so.2
+76e8b0343000-76e8b034f000 r--p 0002a000 00:2a 264079                     /usr/lib64/ld-linux-x86-64.so.2
+76e8b034f000-76e8b0351000 r--p 00036000 00:2a 264079                     /usr/lib64/ld-linux-x86-64.so.2
+76e8b0351000-76e8b0353000 rw-p 00038000 00:2a 264079                     /usr/lib64/ld-linux-x86-64.so.2
+7ffc1d7a5000-7ffc1d7c6000 rw-p 00000000 00:00 0                          [stack]
+7ffc1d7c7000-7ffc1d7cb000 r--p 00000000 00:00 0                          [vvar]
+7ffc1d7cb000-7ffc1d7cd000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

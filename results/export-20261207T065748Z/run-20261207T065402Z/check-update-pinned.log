@@ -1,0 +1,2 @@
+$ ["dnf", "check-update", "nodejs22", "nodejs24", "openssl", "tomcat10"]
+Last metadata expiration check: 0:07:37 ago on Mon Dec  7 06:46:45 2026.

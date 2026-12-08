@@ -1,0 +1,19 @@
+vmType: vz
+arch: x86_64
+cpus: 2
+memory: 3GiB
+disk: 16GiB
+images:
+- location: https://cloud-images.ubuntu.com/minimal/releases/noble/release-20261105/ubuntu-24.04-minimal-cloudimg-amd64.img
+  arch: x86_64
+  digest: sha256:406630c08b5e545fcc7209854b129d47e3af822db128c9f19336593b5a2d3fe0
+mounts: []
+ssh:
+  loadDotSSHPubKeys: false
+  forwardAgent: false
+containerd:
+  system: true
+  user: false
+portForwards:
+- guestPortRange: [1, 65535]
+  ignore: true

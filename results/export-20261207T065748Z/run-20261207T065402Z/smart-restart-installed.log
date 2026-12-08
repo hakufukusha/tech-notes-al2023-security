@@ -1,0 +1,2 @@
+$ ["rpm", "-q", "smart-restart"]
+package smart-restart is not installed

@@ -1,0 +1,18 @@
+Dec 07, 2026 6:54:15 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-127.0.0.1-19086"]
+Dec 07, 2026 6:54:15 AM org.apache.catalina.startup.Catalina load
+INFO: Server initialization in [1818] milliseconds
+Dec 07, 2026 6:54:15 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Catalina]
+Dec 07, 2026 6:54:15 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/10.1.61]
+Dec 07, 2026 6:54:15 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/lab/tomcat-manual/webapps/ROOT]
+Dec 07, 2026 6:54:19 AM org.apache.jasper.servlet.TldScanner scanJars
+INFO: At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+Dec 07, 2026 6:54:19 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/lab/tomcat-manual/webapps/ROOT] has finished in [3,418] ms
+Dec 07, 2026 6:54:19 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-127.0.0.1-19086"]
+Dec 07, 2026 6:54:19 AM org.apache.catalina.startup.Catalina start
+INFO: Server startup in [3592] milliseconds

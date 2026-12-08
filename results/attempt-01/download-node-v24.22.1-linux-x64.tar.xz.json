@@ -1,0 +1,25 @@
+{
+  "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.xz",
+  "final_url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.xz",
+  "status": 200,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 06:51:42 GMT",
+    "Content-Type": "application/x-xz",
+    "Content-Length": "32026916",
+    "Connection": "close",
+    "CF-Cache-Status": "HIT",
+    "Accept-Ranges": "bytes",
+    "Age": "545857",
+    "Cache-Control": "public, immutable, max-age=31536000, s-maxage=31536000",
+    "ETag": "\"b10b57c03db2f31d54d2c4dd19085bd5\"",
+    "Last-Modified": "Tue, 20 Oct 2026 18:43:49 GMT",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "X-Content-Type-Options": "nosniff",
+    "Server": "cloudflare",
+    "CF-RAY": "a6619a773b264a4f-KIX"
+  },
+  "fetched_utc": "2026-12-07T06:51:42.457630+00:00",
+  "bytes": 32026916,
+  "sha256": "6c172a9ab6718f7b801fb5a7bd486af2ee5e32758086a04b84fcce2aa77095e6",
+  "sha512": "2232a5b537320e6aee804cd2b6e26769bb34abad9f90002559b12dc14f723c4436ccb8400dd6df4bdd12202c5d5841be711ba044265701359f203a28b620eb1c"
+}

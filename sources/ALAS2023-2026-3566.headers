@@ -1,0 +1,23 @@
+HTTP/2 200 
+content-type: text/html
+content-length: 14307
+accept-ranges: bytes
+server: AmazonS3
+last-modified: Fri, 04 Dec 2026 19:31:22 GMT
+x-amz-version-id: b34l3AzHNcp8se.VamFL6GkMEGy9omiA
+x-amz-server-side-encryption: AES256
+x-amz-replication-status: COMPLETED
+date: Mon, 07 Dec 2026 06:40:00 GMT
+cache-control: max-age=300
+etag: "bba679adb40a7fe5fbae8de637f6b192"
+x-cache: RefreshHit from cloudfront
+via: 1.1 452b71f809210d4209ddc6e59f6eceb8.cloudfront.net (CloudFront)
+x-amz-cf-pop: KIX82-P7
+x-amz-cf-id: rMFwP_ZkFE04ch5prT7hwX4CPr4v4YHIzJ83oluIaGhuboeP-PPfRw==
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-security-policy: upgrade-insecure-requests; default-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://prod.log.shortbread.aws.dev https://prod.tools.shortbread.aws.dev; img-src 'self' data:; font-src 'self'; form-action 'none'
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000
+vary: Origin
+

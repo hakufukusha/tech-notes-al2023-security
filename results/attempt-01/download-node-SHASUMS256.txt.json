@@ -1,0 +1,25 @@
+{
+  "url": "https://nodejs.org/dist/v24.22.1/SHASUMS256.txt",
+  "final_url": "https://nodejs.org/dist/v24.22.1/SHASUMS256.txt",
+  "status": 200,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 06:51:43 GMT",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Content-Length": "3171",
+    "Connection": "close",
+    "CF-Cache-Status": "HIT",
+    "Accept-Ranges": "bytes",
+    "Age": "11524",
+    "Cache-Control": "public, max-age=3600, s-maxage=14400",
+    "ETag": "\"eef81f7f8e8adaf8c00090de4d563878\"",
+    "Last-Modified": "Wed, 21 Oct 2026 10:34:22 GMT",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "X-Content-Type-Options": "nosniff",
+    "Server": "cloudflare",
+    "CF-RAY": "a6619a7ebb8c00a1-KIX"
+  },
+  "fetched_utc": "2026-12-07T06:51:43.555457+00:00",
+  "bytes": 3171,
+  "sha256": "fdfbffc969c0f604beff0124d409b33a43b53f5c681d6220f80023e0d6df9dc4",
+  "sha512": "eb32eef5ef4552593e64dbb01afca05b9fc1e53fa7a744406f1f0402b5f9ad09d760bdf48c1c34833ba25f95410e22098c5ae553b9806b31b905b32cdf3f73a1"
+}

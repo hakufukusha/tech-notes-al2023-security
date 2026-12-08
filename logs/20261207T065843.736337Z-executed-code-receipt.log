@@ -1,0 +1,4 @@
+$ ["/private/tmp/tech-notes-lima-runtime/bin/limactl", "shell", "--workdir=/tmp", "al23-lab", "sudo", "nerdctl", "--namespace", "tech-notes-al23", "exec", "tech-notes-al23-20261204", "sha256sum", "/tmp/experiment.py", "/tmp/node-probe.cjs", "/tmp/openssl-probe.py"]
+d4870a37c250dcaf74b49bcb1086d87150772a45af506f94b86043cc3a5f124c  /tmp/experiment.py
+d5a031d10380d1e31a322c972de475af89c3516c64db7c78b5e76c6788521257  /tmp/node-probe.cjs
+64521f0c25becb11b831ffe96be66538a316357bec05590c572ae5edd68c003d  /tmp/openssl-probe.py

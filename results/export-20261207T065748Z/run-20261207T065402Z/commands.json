@@ -1,0 +1,534 @@
+[
+  {
+    "name": "initial-release",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:54:02.131892+00:00",
+    "ended_utc": "2026-12-07T06:54:02.141214+00:00",
+    "elapsed_seconds": 0.009,
+    "exit_code": 0
+  },
+  {
+    "name": "os",
+    "command": [
+      "cat",
+      "/etc/os-release"
+    ],
+    "started_utc": "2026-12-07T06:54:02.141430+00:00",
+    "ended_utc": "2026-12-07T06:54:02.144283+00:00",
+    "elapsed_seconds": 0.003,
+    "exit_code": 0
+  },
+  {
+    "name": "repo-before",
+    "command": [
+      "dnf",
+      "repolist",
+      "-v"
+    ],
+    "started_utc": "2026-12-07T06:54:02.144521+00:00",
+    "ended_utc": "2026-12-07T06:54:02.510828+00:00",
+    "elapsed_seconds": 0.508,
+    "exit_code": 0
+  },
+  {
+    "name": "packages-before",
+    "command": [
+      "rpm",
+      "-qa",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+    ],
+    "started_utc": "2026-12-07T06:54:02.511274+00:00",
+    "ended_utc": "2026-12-07T06:54:02.572797+00:00",
+    "elapsed_seconds": 0.062,
+    "exit_code": 0
+  },
+  {
+    "name": "rpm-4",
+    "command": [
+      "rpm",
+      "-q",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n",
+      "nodejs22",
+      "nodejs22-libs",
+      "nodejs24",
+      "nodejs24-libs",
+      "openssl",
+      "openssl-libs",
+      "tomcat10",
+      "tomcat10-lib"
+    ],
+    "started_utc": "2026-12-07T06:54:02.573065+00:00",
+    "ended_utc": "2026-12-07T06:54:02.585630+00:00",
+    "elapsed_seconds": 0.013,
+    "exit_code": 0
+  },
+  {
+    "name": "rpm-signature-key",
+    "command": [
+      "rpm",
+      "-qi",
+      "gpg-pubkey"
+    ],
+    "started_utc": "2026-12-07T06:54:02.585932+00:00",
+    "ended_utc": "2026-12-07T06:54:02.594173+00:00",
+    "elapsed_seconds": 0.008,
+    "exit_code": 0
+  },
+  {
+    "name": "manual-rpm-ownership",
+    "command": [
+      "rpm",
+      "-qf",
+      "/lab/manual/node-v24.22.1-linux-x64/bin/node",
+      "/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar"
+    ],
+    "started_utc": "2026-12-07T06:54:13.152466+00:00",
+    "ended_utc": "2026-12-07T06:54:13.171536+00:00",
+    "elapsed_seconds": 0.019,
+    "exit_code": 2
+  },
+  {
+    "name": "ldd-rpm-node24",
+    "command": [
+      "ldd",
+      "/usr/bin/node-24"
+    ],
+    "started_utc": "2026-12-07T06:54:13.172080+00:00",
+    "ended_utc": "2026-12-07T06:54:13.195626+00:00",
+    "elapsed_seconds": 0.024,
+    "exit_code": 0
+  },
+  {
+    "name": "ldd-manual-node24",
+    "command": [
+      "ldd",
+      "/lab/manual/node-v24.22.1-linux-x64/bin/node"
+    ],
+    "started_utc": "2026-12-07T06:54:13.196138+00:00",
+    "ended_utc": "2026-12-07T06:54:13.207887+00:00",
+    "elapsed_seconds": 0.012,
+    "exit_code": 0
+  },
+  {
+    "name": "smart-restart-installed",
+    "command": [
+      "rpm",
+      "-q",
+      "smart-restart"
+    ],
+    "started_utc": "2026-12-07T06:54:13.208486+00:00",
+    "ended_utc": "2026-12-07T06:54:13.221877+00:00",
+    "elapsed_seconds": 0.013,
+    "exit_code": 1
+  },
+  {
+    "name": "rpm-10",
+    "command": [
+      "rpm",
+      "-q",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n",
+      "nodejs22",
+      "nodejs22-libs",
+      "nodejs24",
+      "nodejs24-libs",
+      "openssl",
+      "openssl-libs",
+      "tomcat10",
+      "tomcat10-lib"
+    ],
+    "started_utc": "2026-12-07T06:54:20.615688+00:00",
+    "ended_utc": "2026-12-07T06:54:20.637227+00:00",
+    "elapsed_seconds": 0.022,
+    "exit_code": 0
+  },
+  {
+    "name": "before-release",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:54:21.497554+00:00",
+    "ended_utc": "2026-12-07T06:54:21.506660+00:00",
+    "elapsed_seconds": 0.009,
+    "exit_code": 0
+  },
+  {
+    "name": "check-update-pinned",
+    "command": [
+      "dnf",
+      "check-update",
+      "nodejs22",
+      "nodejs24",
+      "openssl",
+      "tomcat10"
+    ],
+    "started_utc": "2026-12-07T06:54:21.850722+00:00",
+    "ended_utc": "2026-12-07T06:54:22.345556+00:00",
+    "elapsed_seconds": 0.495,
+    "exit_code": 0
+  },
+  {
+    "name": "check-update-target",
+    "command": [
+      "dnf",
+      "check-update",
+      "--releasever=2023.12.20261204",
+      "nodejs22",
+      "nodejs24",
+      "openssl",
+      "tomcat10"
+    ],
+    "started_utc": "2026-12-07T06:54:22.346167+00:00",
+    "ended_utc": "2026-12-07T06:54:47.763329+00:00",
+    "elapsed_seconds": 25.839,
+    "exit_code": 100
+  },
+  {
+    "name": "pinned-ALAS2023-2026-3578",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--advisory=ALAS2023-2026-3578"
+    ],
+    "started_utc": "2026-12-07T06:54:47.763747+00:00",
+    "ended_utc": "2026-12-07T06:55:06.541662+00:00",
+    "elapsed_seconds": 19.029,
+    "exit_code": 0
+  },
+  {
+    "name": "target-ALAS2023-2026-3578",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3578"
+    ],
+    "started_utc": "2026-12-07T06:55:06.542158+00:00",
+    "ended_utc": "2026-12-07T06:55:25.959346+00:00",
+    "elapsed_seconds": 19.685,
+    "exit_code": 0
+  },
+  {
+    "name": "pinned-ALAS2023-2026-3566",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--advisory=ALAS2023-2026-3566"
+    ],
+    "started_utc": "2026-12-07T06:55:25.959775+00:00",
+    "ended_utc": "2026-12-07T06:55:44.695281+00:00",
+    "elapsed_seconds": 19.014,
+    "exit_code": 0
+  },
+  {
+    "name": "target-ALAS2023-2026-3566",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3566"
+    ],
+    "started_utc": "2026-12-07T06:55:44.695757+00:00",
+    "ended_utc": "2026-12-07T06:56:04.600093+00:00",
+    "elapsed_seconds": 20.199,
+    "exit_code": 0
+  },
+  {
+    "name": "pinned-ALAS2023-2026-3560",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--advisory=ALAS2023-2026-3560"
+    ],
+    "started_utc": "2026-12-07T06:56:04.600546+00:00",
+    "ended_utc": "2026-12-07T06:56:23.623430+00:00",
+    "elapsed_seconds": 19.293,
+    "exit_code": 0
+  },
+  {
+    "name": "target-ALAS2023-2026-3560",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3560"
+    ],
+    "started_utc": "2026-12-07T06:56:23.624025+00:00",
+    "ended_utc": "2026-12-07T06:56:43.273130+00:00",
+    "elapsed_seconds": 19.939,
+    "exit_code": 0
+  },
+  {
+    "name": "pinned-ALAS2023-2026-3514",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--advisory=ALAS2023-2026-3514"
+    ],
+    "started_utc": "2026-12-07T06:56:43.273670+00:00",
+    "ended_utc": "2026-12-07T06:57:02.370432+00:00",
+    "elapsed_seconds": 19.247,
+    "exit_code": 0
+  },
+  {
+    "name": "target-ALAS2023-2026-3514",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "info",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3514"
+    ],
+    "started_utc": "2026-12-07T06:57:02.370981+00:00",
+    "ended_utc": "2026-12-07T06:57:22.655683+00:00",
+    "elapsed_seconds": 20.737,
+    "exit_code": 0
+  },
+  {
+    "name": "advisory-dry-run",
+    "command": [
+      "dnf",
+      "upgrade-minimal",
+      "--assumeno",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3578",
+      "--advisory=ALAS2023-2026-3566",
+      "--advisory=ALAS2023-2026-3560",
+      "--advisory=ALAS2023-2026-3514"
+    ],
+    "started_utc": "2026-12-07T06:57:22.656284+00:00",
+    "ended_utc": "2026-12-07T06:57:23.309021+00:00",
+    "elapsed_seconds": 0.653,
+    "exit_code": 1
+  },
+  {
+    "name": "apply-advisories",
+    "command": [
+      "dnf",
+      "upgrade-minimal",
+      "-y",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3578",
+      "--advisory=ALAS2023-2026-3566",
+      "--advisory=ALAS2023-2026-3560",
+      "--advisory=ALAS2023-2026-3514"
+    ],
+    "started_utc": "2026-12-07T06:57:23.309531+00:00",
+    "ended_utc": "2026-12-07T06:57:36.012943+00:00",
+    "elapsed_seconds": 12.839,
+    "exit_code": 0
+  },
+  {
+    "name": "rpm-24",
+    "command": [
+      "rpm",
+      "-q",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n",
+      "nodejs22",
+      "nodejs22-libs",
+      "nodejs24",
+      "nodejs24-libs",
+      "openssl",
+      "openssl-libs",
+      "tomcat10",
+      "tomcat10-lib"
+    ],
+    "started_utc": "2026-12-07T06:57:36.013547+00:00",
+    "ended_utc": "2026-12-07T06:57:36.025696+00:00",
+    "elapsed_seconds": 0.012,
+    "exit_code": 0
+  },
+  {
+    "name": "after-update-before-restart-release",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:57:36.825550+00:00",
+    "ended_utc": "2026-12-07T06:57:36.835487+00:00",
+    "elapsed_seconds": 0.01,
+    "exit_code": 0
+  },
+  {
+    "name": "remaining-advisories",
+    "command": [
+      "dnf",
+      "updateinfo",
+      "list",
+      "--available",
+      "--releasever=2023.12.20261204",
+      "--advisory=ALAS2023-2026-3578",
+      "--advisory=ALAS2023-2026-3566",
+      "--advisory=ALAS2023-2026-3560",
+      "--advisory=ALAS2023-2026-3514"
+    ],
+    "started_utc": "2026-12-07T06:57:37.188470+00:00",
+    "ended_utc": "2026-12-07T06:57:37.715894+00:00",
+    "elapsed_seconds": 0.527,
+    "exit_code": 0
+  },
+  {
+    "name": "new-node22",
+    "command": [
+      "/usr/bin/node-22",
+      "-p",
+      "JSON.stringify({node:process.version,openssl:process.versions.openssl})"
+    ],
+    "started_utc": "2026-12-07T06:57:37.716490+00:00",
+    "ended_utc": "2026-12-07T06:57:37.843570+00:00",
+    "elapsed_seconds": 0.127,
+    "exit_code": 0
+  },
+  {
+    "name": "new-node24",
+    "command": [
+      "/usr/bin/node-24",
+      "-p",
+      "JSON.stringify({node:process.version,openssl:process.versions.openssl})"
+    ],
+    "started_utc": "2026-12-07T06:57:37.844241+00:00",
+    "ended_utc": "2026-12-07T06:57:37.958997+00:00",
+    "elapsed_seconds": 0.115,
+    "exit_code": 0
+  },
+  {
+    "name": "new-openssl",
+    "command": [
+      "openssl",
+      "version",
+      "-a"
+    ],
+    "started_utc": "2026-12-07T06:57:37.959597+00:00",
+    "ended_utc": "2026-12-07T06:57:37.965007+00:00",
+    "elapsed_seconds": 0.005,
+    "exit_code": 0
+  },
+  {
+    "name": "new-tomcat",
+    "command": [
+      "java",
+      "-cp",
+      "/usr/share/java/tomcat10/catalina.jar",
+      "org.apache.catalina.util.ServerInfo"
+    ],
+    "started_utc": "2026-12-07T06:57:37.965610+00:00",
+    "ended_utc": "2026-12-07T06:57:38.045215+00:00",
+    "elapsed_seconds": 0.08,
+    "exit_code": 0
+  },
+  {
+    "name": "rpm-31",
+    "command": [
+      "rpm",
+      "-q",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n",
+      "nodejs22",
+      "nodejs22-libs",
+      "nodejs24",
+      "nodejs24-libs",
+      "openssl",
+      "openssl-libs",
+      "tomcat10",
+      "tomcat10-lib"
+    ],
+    "started_utc": "2026-12-07T06:57:42.549853+00:00",
+    "ended_utc": "2026-12-07T06:57:42.564115+00:00",
+    "elapsed_seconds": 0.014,
+    "exit_code": 0
+  },
+  {
+    "name": "after-restart-release",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:57:43.311682+00:00",
+    "ended_utc": "2026-12-07T06:57:43.322606+00:00",
+    "elapsed_seconds": 0.011,
+    "exit_code": 0
+  },
+  {
+    "name": "full-release-upgrade",
+    "command": [
+      "dnf",
+      "upgrade",
+      "-y",
+      "--releasever=2023.12.20261204"
+    ],
+    "started_utc": "2026-12-07T06:57:43.663558+00:00",
+    "ended_utc": "2026-12-07T06:57:47.699367+00:00",
+    "elapsed_seconds": 4.036,
+    "exit_code": 0
+  },
+  {
+    "name": "release-after-full-upgrade",
+    "command": [
+      "rpm",
+      "-q",
+      "system-release"
+    ],
+    "started_utc": "2026-12-07T06:57:47.700036+00:00",
+    "ended_utc": "2026-12-07T06:57:47.709870+00:00",
+    "elapsed_seconds": 0.01,
+    "exit_code": 0
+  },
+  {
+    "name": "repo-after-full-upgrade",
+    "command": [
+      "dnf",
+      "repolist",
+      "-v"
+    ],
+    "started_utc": "2026-12-07T06:57:47.710551+00:00",
+    "ended_utc": "2026-12-07T06:57:48.204210+00:00",
+    "elapsed_seconds": 0.494,
+    "exit_code": 0
+  },
+  {
+    "name": "check-update-after-full-upgrade",
+    "command": [
+      "dnf",
+      "check-update",
+      "nodejs22",
+      "nodejs24",
+      "openssl",
+      "tomcat10"
+    ],
+    "started_utc": "2026-12-07T06:57:48.204872+00:00",
+    "ended_utc": "2026-12-07T06:57:48.651120+00:00",
+    "elapsed_seconds": 0.446,
+    "exit_code": 0
+  },
+  {
+    "name": "packages-final",
+    "command": [
+      "rpm",
+      "-qa",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+    ],
+    "started_utc": "2026-12-07T06:57:48.651772+00:00",
+    "ended_utc": "2026-12-07T06:57:48.713416+00:00",
+    "elapsed_seconds": 0.062,
+    "exit_code": 0
+  }
+]

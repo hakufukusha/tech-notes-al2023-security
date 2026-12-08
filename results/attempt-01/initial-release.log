@@ -1,0 +1,2 @@
+$ ["rpm", "-q", "system-release"]
+system-release-2023.12.20261120-0.amzn2023.noarch

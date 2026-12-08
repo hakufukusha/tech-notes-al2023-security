@@ -1,0 +1,4 @@
+{
+  "timestamp_utc": "2026-12-07T06:53:10.536177+00:00",
+  "error": "RuntimeError(\"{'name': 'manual-rpm-ownership', 'command': ['rpm', '-qf', '/lab/manual/node-v24.22.1-linux-x64/bin/node', '/lab/manual/apache-tomcat-10.1.61/lib/catalina.jar'], 'started_utc': '2026-12-07T06:53:10.525835+00:00', 'ended_utc': '2026-12-07T06:53:10.535798+00:00', 'elapsed_seconds': 0.01, 'exit_code': 2}\\nfile /lab/manual/node-v24.22.1-linux-x64/bin/node is not owned by any package\\nfile /lab/manual/apache-tomcat-10.1.61/lib/catalina.jar is not owned by any package\\n\")"
+}
